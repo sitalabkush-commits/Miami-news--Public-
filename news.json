@@ -1,26 +1,453 @@
 {
- "updated": "2026-12-07T23:54:57.047342+00:00",
+ "updated": "2026-12-08T08:59:20.696615+00:00",
  "weather": {
-  "temp": 77,
-  "feels": 83,
-  "wind": 7,
+  "temp": 72,
+  "feels": 78,
+  "wind": 4,
   "code": 0
  },
  "brief": "",
  "items": [
   {
-   "title": "Is Miami still a tech hub?",
-   "source": "The Riverdale Press",
-   "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPN1dkdkpmRXBaaXBNenVLaUl1NndlRzlHdGlocU1VY3NpNHdEcDltQ1ZIMzBRTEgyb2NWOXlFZnJzZ1E3UFBsaWtaYnR5RmVFZURReEo2QUdRdHVpODFFSktBbTh6SmUydmNiUV9hN1NFWkJOTmx1UWlqV1FfTUlhdFpLMms0SUpRdk9Z?oc=5",
-   "time": "2026-12-07T23:41:23+00:00",
+   "title": "A Powerful El Niño Looms Over Miami: Storms and Tornadoes Expected This Winter",
+   "source": "CubaHeadlines",
+   "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE8wbnRYeW1KVnVwa2hxTXBmSjZFX1Z2R3RIR21pcGFqbVJmX2pBWDNpNGM2UWFkWk9GMFhzS1d6aUNLbUQteDh1VkVSNnZ1MF9XbXQzOS1xV2c?oc=5",
+   "time": "2026-12-08T08:05:41+00:00",
+   "cat": "Weather"
+  },
+  {
+   "title": "SBS Finds Buyer For Miami HQ, Eyes 2027 Bankruptcy Exit.",
+   "source": "Insideradio.com",
+   "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxNS0NhcW90LWxDQmdvNXZoNzNxNkE1QlY4SDdwME1JeW5sLW9IbmJQa1hRYUhoenhSN21EYWtlNDlrODV2N0FTYllaa2ltNVgxN2ZWLVFfTVRlendFdExkZ2lZSzhZVmZpM0tnRXBkY3djWGE3ck1vOTljLV84MUpKbEZRb0RWcnRjcVY5NXM0VFlBeXZKMjRfRWhBS2g5dWJUMWI2S2ZManM5TzF5Um5MVklpaTlPckdoUmtpYnBma1FsQlVxekxQMTBkVkpUSnlld3hN?oc=5",
+   "time": "2026-12-08T07:59:00+00:00",
    "cat": "Top"
   },
   {
-   "title": "Animal Advocate: Dog loses eye after stay at Miami boarding facility; family demands answers",
-   "source": "WPLG Local 10",
-   "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxOT2RZcEUxcFFHc2dSRl9fQ25XVWRnYzk0anNLWlVyUWRYSUItcTBGU2JHM1Z0SzQ2VlhxT0RuYWxQZC1SdFRWU3FWOHFmeXF5UHZQWVdoZWtFQV9Dem1Bbmkzc3pMQkhvWklIRVBLMGZ1MUNJTDRQVkdKbk1ZYktIMnQ0WVNZU24zT0ZCRVU0TzJmcUJoa0RXaFRSVGlJVjBDRnRwNTIycVNiRmw4WDJIOEozYzFpZWZQRThsT3F1OGVKbUswQUhJOEJNWQ?oc=5",
-   "time": "2026-12-07T23:25:13+00:00",
+   "title": "Miami Dolphins are not playing good football but Hoch refuses to tap out on watching the Fins",
+   "source": "Audacy",
+   "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxPZ2dxMktncElPMFhqZHZISGZYR3dGWE5Taldsb0x0eVZwNkIzeE1lalVMZzAyZnNqc3lfa0RfNWJ3aGswSkRVVERIV25rb1RGcDJsejJSMkpwaW5VRHJvTTZOLUlOV2tSMjYtNTg0elgxTzNjN2JTbmlrVWx4eWpMUTVWaHNYY2dsRmMzYmVIeGZpQ2ZzQmtHS0hrVVlVM2xWTGdUenhMS3NXZmg3N0hpMjhmVHVqdVc5SEE0b0daNnZpUlUwb19wNGlIcFVyTHp3?oc=5",
+   "time": "2026-12-08T07:36:43+00:00",
    "cat": "Top"
+  },
+  {
+   "title": "art takes over andaz miami beach with reisinger's pink drapery and REEFLINE choreography",
+   "source": "Designboom",
+   "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPTjBzcm9BTUptSGtmZGhma3RhUjBGLVA0bzd2TmFDMTJaWkNmU0o2SU94ODFQcFk1SUFsT1Z4WHN1a2JwcnhYZVExazJ3ajVSUS1DbzZiUW1BYksxUjZqdk05MV9VOWM2Q0VZTmlqV1F4VUh0bkFFSERRajg5a29GU1ZRM2dHNmN3UDl4bjRDZkJMRFZuWEZoRmd1REFmcURzSXFSdC1TLV9vTC03?oc=5",
+   "time": "2026-12-08T07:17:44+00:00",
+   "cat": "Top"
+  },
+  {
+   "title": "Why did Florida attorney general just threaten a state takeover of Miami airport?",
+   "source": "Tampa Bay Times",
+   "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNNElkckZyY2ZsUGRKUEw4bVBNUkFjeFk5NG4wTnF5d21NM2locDJBejdhRWpRMWxqSnVUZkR5dWN6SmpISEcyWGFrOWEtN3lEeXdnTzBWTzUzTkt0LS1MdlM1V0ItLVpQaUN3Tm93b2RCSHc0TUwtXzZPRFI3M21LMWZtUVh3Tnd0RWZnZjhLTzJGbk9BTV94SEFUNA?oc=5",
+   "time": "2026-12-08T06:56:34+00:00",
+   "cat": "Top"
+  },
+  {
+   "title": "Jarrett Payton still has faith in Cristobal & Hurricanes to bounce back after ACC title loss",
+   "source": "Audacy",
+   "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxPM1ZYb2dZOV83QTlmY0hUT2lNSEk2aHF3Vzd3QWdQMGRZX3BjRXdjNUxGUG85WWlMa3c5V193S0R4N2hvZUpIWXY2N1pKWjZjNXFyLUlCQjdtdFhWanY5NGh6cnV5dUlYeE5xQ2E0SkI5Q2hlUXNPR3hNZy15V2lKMXBxT0UxZ1lxakF5ejdpMHY2dWM0SUV0enltcl83dkJpLXZnS0pveFI1TEd1ekpocmxXVWxqLTlxQ18tdnRySm0wY09acjNaTkFPcU8?oc=5",
+   "time": "2026-12-08T06:55:55+00:00",
+   "cat": "Sports"
+  },
+  {
+   "title": "2700 NW 2nd Ave Unit 301, Miami, FL 33127",
+   "source": "Realtor.com",
+   "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQbzM2VnJTQzFjWlAzZ2lReG5iQ2tabE5ZVFY0dHFXSHlJMXBGOE5IQnJtSTNvMXZaSWxIV2RrUHMxQVEtRjFGYkdNVzhBV3kwN3gzVlpaOFl4QkxuVk4zNnZQY09fcEdoSlZSbTdmNnZLYVhvRUJCNlE5RE8ydGtGeEtIZGJNYnhHMEtkZUtxN1gzSVJZd0gw?oc=5",
+   "time": "2026-12-08T06:44:10+00:00",
+   "cat": "Top"
+  },
+  {
+   "title": "From Miami to the Finals: A Guide to NBA Championship Betting",
+   "source": "Hot Hot Hoops",
+   "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPYTc2V1FHcndyWjYwUjZIQXNBZl9YQWNCVFdmN1VmLUtnQklTMllkLWhsdTFJZXZTVHREcGhCQ0hvY01uRF9YYnNaYk5yb0h6NGdESTNnZjIybXhmZTFCckEwSzJtNlNMVU9xRlpBbENsMk1fdjBfWlVwX1hCZHZYeFBVTEhBeDgwTVhoaHpqbEFPRm9GenVDbV9QS0g?oc=5",
+   "time": "2026-12-08T06:33:45+00:00",
+   "cat": "Top"
+  },
+  {
+   "title": "Theaster Gates Honored by Coney Family at The Setai Miami Beach",
+   "source": "Haute Living",
+   "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxOdUdyNEtKV1BOOUpsWElVR2s1TU9ld2U3OTJQel9tVXpXa0g2NG5nT2FCNk1ObXp5ZmNjWnN2TmdmRGdsaWxUSVlBLWkwOEt0eXdNZmdtOERjNDJfSmZINXFlRU5oZUNmWmJmU1pUOE1JWThWV3RFR0dsSG80a0VRTDZsZmRLcmFEYWozV0ZSazh4d2xLNkU2WXh0S3hzLTVud3RqV3dyY29YTmcxWlpmbFJ4SDJNYTNicHREZk9vT29zZFVRMUE?oc=5",
+   "time": "2026-12-08T06:21:34+00:00",
+   "cat": "Top"
+  },
+  {
+   "title": "Heat crumble in Indiana in absence of Giannis, as Haliburton powers Pacers",
+   "source": "Sun Sentinel",
+   "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPOGlpYkVidUpVNkRwbjV0VVRmenItSTl4SFVhYlpuYUU2N2JBNFFIUlBnNEEweF9MenJfVmxrLWpxLWFIc2JINkZSb28tVEJHYWZhS09sMlNBSDdZNlVyMm9Oc2xVVXpqYWwzelZYVUtZaUhZWFBTX3ZZcXlvMVNxZk9aaXZhWURTbGRHQUZ5OUZibGd3MThTMmJnOThueC1TNFY2N2Ewb2ZySVRlNWc3R0pYWjM?oc=5",
+   "time": "2026-12-08T06:18:53+00:00",
+   "cat": "Top"
+  },
+  {
+   "title": "68 YO Madonna Faces Flak For 'Embarrassing' Miami Act, She Crawls On Floor, Shows Bizarre Antics",
+   "source": "BollywoodShaadis",
+   "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxNd1k4VEZyMWN2SmVobmppTzd2YjgtZEVObmNramQ3T1E2N1ZUSlRTc2ZORmtZWFFPR29nWGdfZlI1c29FdzV4OXJrbG0yU3hTYWhMVGEzUlhuY1lsVTlwZkYxMHc5UHpHMlVSb3BaQVdsV09fYS1CUllwQkxPeHI5WUcwVDZZai0zOWJaYXNyZEVhLWY2UE1ySnZfQjJudHJEU1pObHgta2hRZ0RvYjBMb1VnTDdncWs0UW5OTVFyQWZBcUFUVGfSAcsBQVVfeXFMT1FkRTdiMFFJbmVVV3BZOFQ4NmdaaWZmQ3ZrOWVCUWRzcFhscEhjU1cwTnhsYUUzWm4yY3lyVU9fbFVoMy1XYk1Da3ZVTTNTbWxIRlR6a1VOYTIxclRBODJNSG5yNHdZNmNzZkl5NDFoXy1lTDBaNkR3blY1Vm5QcGhIc0J6TzltOHVEWTBNQzJzUTRoLVowRE0xX1U4blAzNGkyMFhDQkZndVNCdzZfdjlYdE1Db1plR2ktWkxUVmtCOUctSWNQYlFQb1E?oc=5",
+   "time": "2026-12-08T06:15:54+00:00",
+   "cat": "Culture"
+  },
+  {
+   "title": "Christopher Joshua Benton calls Miami disco ball \"mission accomplished\"",
+   "source": "Dezeen",
+   "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQTjdKQl8yWmNNdmNVdkd2MWFEVzVHclhSdTczWElVWEVGSnc3aTJheEM4ajllNjR5cVN0RUJuTHBiSlRoam5qeENVT3FCb2dJTVVYZENZYi1Sa2w1WmF5a1MtLTZiVkVpYzdvM09oeklqSHhzaUF2amJVbmxmNmpTVjdNTzFsLUtUM1p1WlpvWXZKMUFyeTRLTG1CUUd3dHBMRDB6UnJjQQ?oc=5",
+   "time": "2026-12-08T06:00:00+00:00",
+   "cat": "Top"
+  },
+  {
+   "title": "Sports On The Air: Tuesday, Dec. 8, 2026",
+   "source": "Miami Herald",
+   "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE40MHJLTGFvRHA3V29UZkUzaW5LRkJoaDhvOEJWd1Y0c3RDTVNvaEdWYmFITHRWMW9HSnEyMGZSNzZsWXRJY3dfMmV2SWFEY1plMDQ0ZW1sZU8zVG0xc0lHQUowVHpHVUhUQ0Z0NktnWkY1c3lSeXRhcmJGV3lBdms?oc=5",
+   "time": "2026-12-08T06:00:00+00:00",
+   "cat": "Top"
+  },
+  {
+   "title": "7541 SW 157th Ct Unit Rear, Miami, FL 33193",
+   "source": "Realtor.com",
+   "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOWXpadGtMeEVEUXRyR3FTQU8wZHZDVUUtemtyVG1kcnNRU1NOYzRDMGZPbi1TVFFWclFVYlRDN3JOTDI5TnYyVndsQzd3SGREejc0VDZ5ZE5WWkFMYndBb1ZUVUd6NnJlaXZpYkRNODNVeDBPU2J2R0wxYmVwVU1BNF9CdUI2dDJrT09aaQ?oc=5",
+   "time": "2026-12-08T05:50:20+00:00",
+   "cat": "Top"
+  },
+  {
+   "title": "725 NE 24th St Unit 1607, Miami, FL 33137",
+   "source": "Realtor.com",
+   "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOSFk3eEt6SmQ5QzJGUVU0MVBFR0pZUkRBLW9YTDQ4YnhkQjJpZFdxYmxuUWE2NnhSVmNLSXZIMkRNdEc1VmhTdlFGNURxOFZ4bUhOVEdhaVUzZkwwbkw2bFdIR1BuU1BCbHgwUXdYRDJzM2kySUdhNDRoRXVLU180eFRlSE0yM1ZYc2J5M3B5ejBaSks1SzV3?oc=5",
+   "time": "2026-12-08T05:50:20+00:00",
+   "cat": "Top"
+  },
+  {
+   "title": "Star Gazing: Miami Art Week 2026, ‘14th’ Premiere, USHER, Olandria, And More",
+   "source": "Essence",
+   "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTFBSQklLSEZSdHA1ZVFucl9JMTJzQjNaTzE3ajh2a1RKcG1hVFVNMDc3ZGp3UTVlQTdDUUJtWnl4REotOExwd3JBcjFpSmVRaW0xVWM5emk1a0FKTmZ3bHgzcHlYelpkU095YUN1cnZIUFNsczNHeGI2ZXBR?oc=5",
+   "time": "2026-12-08T05:45:00+00:00",
+   "cat": "Top"
+  },
+  {
+   "title": "'He was raised right': Ex-Pike star, Miami Heat rookie Ryan Conwell excited for Indy return",
+   "source": "IndyStar",
+   "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxNV2R6NjlGbmpXaDI1OFR3U2s3RmlTZUVSNEJNQmhFMFRQbHdXd241dG52bU13YVlSWmp6QnZNbjVFSTc3cDNiUkV6WFRiZUlyYk1teTZwX3ZoU1VWMVk4U2dtbUtoWS1lelZEMmhMclJWZWI4ZllSQjk5d0VZQlY4eWctd0RUTm40QUZXQTZyUTg4dXVZY0pZWEgydU1ROUxfaVd2SDE4ZHloOVhseXYyTm5qRGlESFJVQkdpMDhHbmJ3ajZTWFdIVzJlU0xmT2V6dzlF?oc=5",
+   "time": "2026-12-08T05:34:34+00:00",
+   "cat": "Top"
+  },
+  {
+   "title": "A Northside bagel shop with Miami University ties",
+   "source": "Cincinnati Enquirer",
+   "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxOM2lVRjN1dmlQUy16MHllZlFJNlNHNm9BTjktTG5qRVhNcWJxYldOVWtfWmlhRzVKMXNwYUpvdWh4endlUVdSTGNIUWFJWl9iMnllYXVHdXZoODRhQUIyYjhMVUJqSGhnbC1qMGYxdE5zMjQxZjNOX1ZRODNJTEZIUmdVM1hNTG5ZbFhQV0tESHhKYWs5cXV3Tmd0NENoTmlObTFyNFBLeENJYWxNdlFIVEJiM2NkSXBlTkI0RzJyWWN5eDdDM0RQUTc5WUM?oc=5",
+   "time": "2026-12-08T05:20:00+00:00",
+   "cat": "Top"
+  },
+  {
+   "title": "Miami’s Iconic Nightclub Bardot Is Making a Comeback in 2027",
+   "source": "EDMTunes",
+   "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNZ01Jal9kVUZpbUd3dmdiQUhWREcwRVJLQVVNbTJLN1pWeDBpWEMwR0dqVk8zT05IcTRGZnZ3dWt2Sy00MDFSeHl2eklrZFQ1Q3RTN0dZV0JVbUdsZFRoT1VBamlqMXdWcXA4cy1qQzFKWDlYLW9jcGpYSWt1RnBYU0JPS0ZLdmJwZmpmY3dCOW9HZ1I3d212YzlRZG0?oc=5",
+   "time": "2026-12-08T05:14:45+00:00",
+   "cat": "Culture"
+  },
+  {
+   "title": "Lionel Messi Addresses Possible Inter Miami Contract Extension in New Video After MLS Playoff Loss",
+   "source": "Bleacher Report",
+   "link": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxPNWVoOU9KZkF2d3lsSTVrelhLY1dfLURmaHBoTFBybWVDc2I0Rm5kWUxqYzlIZjRUZW9tcV9oUS1FSTJlS0ZtVVgzOWJraDYxSDdGOUV5ZU02TlJGSGp0aWZqbDYzLV95c2lkT2dpTFY5dFhYR3FpZlRnekV3Y3hTQUxUeVhKOUFLZHg0Z3h2WHQyR3BJSU55enFXdzVvTWNFazN3cjJCSE90dy1XaUxMX3YwMi1sdnREbVRQZ0VRMlc4WnFYekZFZGd3aHFvTDNYM2NRMVgyOA?oc=5",
+   "time": "2026-12-08T05:10:42+00:00",
+   "cat": "Top"
+  },
+  {
+   "title": "Miami Heat 110 - Indiana Pacers 138: Final score, results, recap, box score, stats",
+   "source": "Yahoo Sports",
+   "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE1ZZlJ3NHV5X1NnbEpmWE9WZmh0dEs4NzU4Nk9RUVlyVzJzQzFmalVPbXpXQ0ZUYkR2ckp6X1JXQmw3ZjhCX2xveE81dHVrbE0zcGpDNEJXSGl1VXJNdmtZYS1wUWxGa1U2MGEtYVRjLXBZNlJV?oc=5",
+   "time": "2026-12-08T05:10:34+00:00",
+   "cat": "Top"
+  },
+  {
+   "title": "Access Up to $75,000 in Loans and Free Guidance: Resources for Small Businesses in Miami-Dade",
+   "source": "CubaHeadlines",
+   "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTFB4ZGUzdGwyeGJXSGxsWnh0UTlCMU5CSVRtaEM1Vm9Ya1dSLWhleHFnVFI1VGZCU2drZzdfaElvS25uX0pvNmswUG45U0ZkMkQ5aUE1NUg5Ukk?oc=5",
+   "time": "2026-12-08T05:05:21+00:00",
+   "cat": "Local"
+  },
+  {
+   "title": "Brooks Nader, Shay Mitchell Celebrate “Baywatch” Reboot At NYLON and e.l.f. Cosmetics’ Mi...",
+   "source": "Headline Planet",
+   "link": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxPZHZIb0hIcDhybF9qZFRHQXY4Z2FhdkluQmxSbHJ0aHItSlNxc2tvbGRzSTFxSmtEMnhEaGlfRGo0NXV0RVdtMHdJd3Z4YnpUTUNGcjNqUTU5THBUdkFMalRzTlZkSEV2aWxDZGpteG1lSkRpSWl2Tm1GNVg1WmIzZWo2NTFEak9yUWQ1cU9Nb1lUTW1xUkEyNTBCaGxaaWdxSFV0V1pqN0ZlQW5ISjAtR205LWJTQVQzbGpVclB0Qngtc2VDcXFLZC1BUlFvWTNZalk2NmM4bUxQWmFBRlNj0gHkAUFVX3lxTFBKMjRJOHlvQ2N3T0lnczl3TTl6NHV0QW45VFhaUUVZT1lsV2JtNUNObXZDamlma1BfVGVaV2FrVm1CbFZzTmVQRWJ0VDhjSGlOMDZUWW1vLUxSUDhmTlNXYkJ3c1E2d0FyUWljV1ZvTHF2Z3R4N0Z4NjZWM0xkWUlKOGFlWTUtV0hoS05adlhJdjdYQlZhN0l3VE9FYjN6Vk5GQVNscFVqdHJtanpxZ3NGVTFmRHhRNEJ6RjJHbWViNlZWZU0zTC1TMzhNM0x2TWZfNEpKV1hGa19rT3c0TVR2LXZnaQ?oc=5",
+   "time": "2026-12-08T05:01:39+00:00",
+   "cat": "Culture"
+  },
+  {
+   "title": "Record Warmth but Cooling in sight",
+   "source": "WSVN",
+   "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTFBNUXpxUUpMSmFiWGFBR29hSHl1bTFZTFBTQ0o0bTNnOXUwT2hzZEVoaW9SMzFTcmFKeWI2RFBBUjA0X3Fib2t6SkxoOG1TZ2VTRDJ2aEFDRFR2YV9jZ2Y1X3AyQmItNUtpeUcyZTJLTjRLRHM?oc=5",
+   "time": "2026-12-08T04:46:07+00:00",
+   "cat": "Top"
+  },
+  {
+   "title": "3-month-old girl dies inside hot car, North Miami Beach police say",
+   "source": "Miami Herald",
+   "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOMkp2YXBWa3ZBaGZCbHV1RU90RTYtUUl2d2JJVUlWR0x0d0FDNUxlV2QzTjZQbnNTRnhjQzdwUFBSY083aW82WW1FMU5YSHJmTG5WN1dHYmtpOFNVeldkMGI2YzJlc25fV0t3a1NRNlhiWGhLZnQ4enlaZ201clptMlpDWTV3bmFO0gGIAUFVX3lxTE5zaEdSOFR3Z0FYem11eGprRXdWejJqUVhON1JYOGo4SVVMRFMteVExeXlBVXdCbDVYbW1MczAxd2YyM3dQS2YzaDJfUnVhVXVCSnV2SmFCM1RaQzQ3bTdoX0ZTRUIxeXhMb1Y4eXdVVFh1SUtLTG5FS0hONVVWSlYwZXJuQnRYVks?oc=5",
+   "time": "2026-12-08T04:45:46+00:00",
+   "cat": "Top"
+  },
+  {
+   "title": "Miami QB Darian Mensah Leaning Toward NFL Draft: Report",
+   "source": "Yahoo Sports",
+   "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxOLXpJbHY2SmRYZkJyM2I3ZUtMbG5Lci13VUhNVC13T3JFTzlWSjhFclJfNHVrc0VfU2NhV1hMLXZpa1ZUTWppY1NmYkJHSEdPYVlMVWd3anJqOGp2NlNjc3o3cTN2N18wM3dtNjJYZHZiTFRKaTJZVmJZU3pVbHJPTVhUOWxsUjR3QnFV?oc=5",
+   "time": "2026-12-08T04:38:00+00:00",
+   "cat": "Top"
+  },
+  {
+   "title": "Miami Immigration Court Mega Hearings: Long Lines, Late-Arrival Risk",
+   "source": "immigration-analytics.com",
+   "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNTVFzVE42TkZhVE5QazhzQ1JZMi1oZXc4OW9MQlBSZ3hPYWFwbVFteWRRYXVRU19mUXBzTkJfVUtseXlBcG1nbmtnN3JVNm1XeFpLSFAwTU9rbFhLRk85bHFLNU5DaF91c09ldFZ2M09scUpBN3YwMGUtS0dyVlc5cjEtU0thdDhXN0ZZ?oc=5",
+   "time": "2026-12-08T04:36:43+00:00",
+   "cat": "Top"
+  },
+  {
+   "title": "Febal Casa, Bontempi & Zaha Hadid Architects Debut ONDA in Miami",
+   "source": "Haute Living",
+   "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOUWxhdTI5UXZUak5hR2I2dUdtdURqYmdHTG9Rc0ptWHpvaXRxWlhNaDg4T3pEUHJMRUFoLW10V1lIQzhzQVlYYmQ5cGhEeGZweHUyOG1jTGxlT1NfbEJ4YVFCdEM5X2Z4YVA5N3BRczFiU1VEYnVfNVJZdWtnS2FuSEIxY0VrNU1USkhleTEtS1oxTGc0dDYzNmh6M0VaOWJ5UVBMRUNIckhDc0RIQnc?oc=5",
+   "time": "2026-12-08T04:32:58+00:00",
+   "cat": "Top"
+  },
+  {
+   "title": "Lionel Messi reaffirms his Inter Miami commitment after Argentina return rumors",
+   "source": "New York Post",
+   "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPdjBwVS0tNEUxNm9NNGh6b3VLMmNUaUJLWE5xSm9nVUhmcTEyR3VmaGkwNzlaMFdnYmFVeDIwNXNzcVEzSHdQMmRlbnpla3VsV29vVF91djc2cW1JazBKMTlwV091dGp5bGQxTUtFVmhhWXZNRF9xeUdTZndfeWlWSVFIdFpYRjh4Ml8yU2lhcHZOcXdHMm95Tk5WSExhOFZDbTd6dFIyWF92VUNLVjBjUjZfTkNWRzVEbFlQMVNlWQ?oc=5",
+   "time": "2026-12-08T04:25:00+00:00",
+   "cat": "Top"
+  },
+  {
+   "title": "Denver Broncos pay tribute to Jamar Cain during game against Miami Dolphins",
+   "source": "CBS News",
+   "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQMWdGVFVvcEE5TzdodXVua1VLQVpMSmlvNkJSZGtsczhlc0xsWVVNeE9vdnVSZ2FDQmdHem1nOVNqdFRwdXRDQUZyeE4yd0VXajcwVXJYcGJsb3hvMUlJYU44ZHNhNncwMlhwMWRhUlVUdUExTTRJSGJzQ2JBbXpaVHY0d1ZudEY3bE1xbkota0I3RU00SVc1MXd1WnRzOHV4WjE3YWY2NXQ5Y2JOMEdmeGJJTHpQZw?oc=5",
+   "time": "2026-12-08T04:23:00+00:00",
+   "cat": "Top"
+  },
+  {
+   "title": "Miami Beach cancels G20 lane closures, parking bans on Collins",
+   "source": "CBS News",
+   "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPNUZ5V0N0TnlJYTJVaDlJdmpUb2VzTUFpMkQ1ck5vQmVLcEttSTdRZVlNWVJCQ3hHSlZiVndVZlozMmhMQWdTMG1udnF4LUlrWVZ1SWxlY1lvdV9OdzgtRndCOHItVjNPSkU1anlfbEJ3MTJoZFFSQkRCTGZVc29kZnpDU25pbGh4Qk16emRISkxBZUxsSUtFc1lNem9pbG8?oc=5",
+   "time": "2026-12-08T04:20:00+00:00",
+   "cat": "Top"
+  },
+  {
+   "title": "3-month-old baby found dead inside of hot car amid record hot temperatures in North Miami Beach",
+   "source": "CBS News",
+   "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxNRlhnR2tMZlE1SWNORUZnNHpXcVdkcjlQZGEyTWxxNW9GUWJsVGU2TFRidDJ4bXVITVo4bk96YXhoNWJGOXh5bEplT3RkcHBpQlVxTTFMMEllemJLMXM0QTlROXhkaWYtREhOZElZbjFHeWw2RU5RWFJmNWYxUllNNlQyMzhKU1JLX1k1bWx2VG0yVkRlOUk2U0x2ZXYwZmViUjlwZ3BQMG45UlJxcURhZE9iS1g5b2dvVHhxeEY2cnZwa29ZRWo3S0tWTjk?oc=5",
+   "time": "2026-12-08T04:16:00+00:00",
+   "cat": "Top"
+  },
+  {
+   "title": "Steve Fridrich on Nashville's housing crisis: 'We haven't solved it. We're not going to solve it'",
+   "source": "The Business Journals",
+   "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQeFpvdTY2RlpNUmp3VFBlclROTEFfYU5QQXpjbUtzejZWUWwySnFwMFNRWjJnVjNfQzVzeVMyUmtpM3V0SXNaeGN1WXJpU3N6WERWR01aelM5bGluSENBcVFObEQzQmtQUi1iYXQxS0FiQzU1UGFhYU1CRGt2cTMxQ3MxUktlSmIwTHIzSHJMT0JEdEM5ek9KQ0cxa29VVlo5ei1KNXdrN0F6NzA?oc=5",
+   "time": "2026-12-08T04:10:00+00:00",
+   "cat": "Business"
+  },
+  {
+   "title": "Sabrina Ullman",
+   "source": "WKYT",
+   "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE5tR1ZBWF9ucEZaWnl0MEdidk1ZMzNhUTF4cUpUZHc1WmY2REJEQnF4YmtEaTFqaEVzVy1iV1JiSVA5RUhqMHJYbnhKUGdwOFhFb29jQlNrSQ?oc=5",
+   "time": "2026-12-08T04:08:37+00:00",
+   "cat": "Weather"
+  },
+  {
+   "title": "‘It is painful': Baby found dead inside hot vehicle in North Miami Beach",
+   "source": "NBC 6 South Florida",
+   "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPcTNuQWVOMExWSU5yeVZFVlUxRzZKSmdfNUh0c1NYUk83ZXJqT1pmTGs0Sk5Ld2xpRWdMLXBrLUM1aVR3SWhENUItLWlLTFRoYjdVTTdEODhfbm9sYWNSNkM0WThVdWNrQUlYeVIyenppSWNENWwxc1FBR0g2MlJSRjdPanpVT0NsQ0dFNDVZRzV6d0w2UmZsYTY5VkFsS0HSAacBQVVfeXFMUC0zclRlRUtsQXlnUWU0bnBZbkhtS1l0U0VXaTJJTDFVVFZRNDRDRFlZUUJfTnFmdWhmaWc5R0g5V28wTURMSXVqMzRwb1FXLVJVM3lzdEZ6Vk05cG5KMzdzaVRWWS00alViNFh4UWtFM0ljdThiUVBfU2hGeVN5X1ZjbW82SDJvZkpOUkJaWU11WjFESFVhdDV1Qjdxc2tOcGU3QkhxMnM?oc=5",
+   "time": "2026-12-08T04:07:05+00:00",
+   "cat": "Top"
+  },
+  {
+   "title": "Lionel Messi Confirms Inter Miami Plans For 2027 Sprint",
+   "source": "Dallas Hoops Journal",
+   "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNZjhDMHg0b2Z3YjkzY2E1a2tScmZVZmpHY1dCYTFNYTBCMWgzQURVaHZjSVNyMmVQUlVlTDc2UlNkZUZ3NzVzanBid29yaXFzNlp3ZUplTEZBRVEySzRGbFQ0MHZpNEczWEpoUm1ITGdYSVpjc3AtLUxLdm5sYWYtbUpwbzV1V0k?oc=5",
+   "time": "2026-12-08T03:54:06+00:00",
+   "cat": "Top"
+  },
+  {
+   "title": "Tom Brady talks local sports teams, possible NFL comeback at Miami card shop opening",
+   "source": "WSVN",
+   "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPTlJuUHM2UEpaWWxDTXdNM3Fsb2haX0ZVX0VQVjBpM0RMeFZWR2R4TnFHY3dxTG8wZ2R5SGlOa00zQmFPQ2x6Xzc3X3ltYXd3akZTbXhnbUhzc2RKTzI5MzhMNHd0eFpyMUJuYl9LU3FBQzFIckQtbm9weTdkOVJlV2NGQmp2NXgyQjZydEpmRlhaZVZhM3YwR05kS2pIcGpaZ2hxTmxDX0xzTmNV?oc=5",
+   "time": "2026-12-08T03:37:14+00:00",
+   "cat": "Top"
+  },
+  {
+   "title": "What Does a Sinking Disco Ball at Miami Art Week Mean?",
+   "source": "The New York Times",
+   "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTFBhbUR6SW43LTFtRVU0SDZRWFBya2RzLW1YZEJocXdsZ2pDMkFtU3ZmZWJCZnNlOWVONWNWT2JVWXJnVmxRSFRnWHZOSFRhTVpCQlhXVzYySkktbzVoY1lLazY4X1plN3dwLTZwTzVHY2JEVXJZVE1pSU1HZmY?oc=5",
+   "time": "2026-12-08T03:36:14+00:00",
+   "cat": "Top"
+  },
+  {
+   "title": "Luis Miguel Announces 36 Date 2027 Tour With U.S. Shows in Los Angeles, New York, Miami and Chicago",
+   "source": "Rockum",
+   "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxOa0RmOG8zTkpHazRmQkhHbF9QQW9QNTVudlNNYThiQ1RmcDFNckVvVXgzWXItMnJnek9QMk52Qk15alJSRjVwaE5jaXBFdUR0dTFXbng0QTJ2SkZpQU9iUHpHQ1U1X2VGN3ZJcW5FX3dxTl9JRmg4OWdpN0htbXhLWkZaYWFSOE1NdVQtNl9qUklqQkhrekp6elhfZkJDZENMUV9ZZ2lzU1FnczZTTW5aUkQzTmpiN3d4ZURaQXJwNHZyMXY0SGxXeG96dEFpYVBw?oc=5",
+   "time": "2026-12-08T03:32:24+00:00",
+   "cat": "Culture"
+  },
+  {
+   "title": "Heisman finalists Darian Mensah, Jeremiah Smith could bring 2nd straight award to South Florida",
+   "source": "WSVN",
+   "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNRUc0UlFpdkZwbWV0NkZDVzQ4c3J6WGo2SXB6aEJuUHNsLTJJQmVCbDNHaEVsOUhLTVI0dmxER3l1XzQ0X3pPWkc2SEF0ZUtlM0tqajNzNEM2MG12cGl3NTZjcXY4c0xFMVdoMWRfY3dKRmtsenlycEp4SjRYbURlQ1Mxdk13TkRXcmNsbFotaw?oc=5",
+   "time": "2026-12-08T03:30:59+00:00",
+   "cat": "Weather"
+  },
+  {
+   "title": "Palm Beach County school day to end early Dec. 14 due to G20 summit traffic, road closures",
+   "source": "Sun Sentinel",
+   "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxQaXZhcGRFWjdzbFZKV3BYM2paMUhlQ0ZXQTVPRmluWnNhenRvUEFVTEQtTDFVYVJkdXRWN1VNSHlBM012UHoxSFptME0wMExaanV3ekh0bDl2dVEwYUIxajRKaVZiUFAzX1FvRjVCUXFFOU5OYk5MNzBsTTMxT1o2T09BekdLS0NNNWRJTjVTeHFhVHZhOHNHSE4walBVSHllRVZBWWpNa2M4LUlES25NMHpId296ZlZXcGFGX01LMFJNVm9oLVluWQ?oc=5",
+   "time": "2026-12-08T02:47:54+00:00",
+   "cat": "Local"
+  },
+  {
+   "title": "Giannis’ family office reportedly invests $60 million in Chicago real estate",
+   "source": "Eurohoops",
+   "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPRGhFb1hBSDUtdkVVc0I5WVUyODRzdXBGbU9rNmdPNXZpMnJYN0ZHa1VUbDNHRFUyX0NqcDRlY0xGMnhJWERBYnFYMy1rT3dtWTZqMW5NeFRNQ0VfTzFMSVJMUTd6NkVLaFNzSzkxMkJYQ0ZSREhtclpWRXlzeHFMTWF2UVNiV3FpVFpBV3dhMUtZMFdsMHk4?oc=5",
+   "time": "2026-12-08T02:42:00+00:00",
+   "cat": "Business"
+  },
+  {
+   "title": "Dolphins’ Malik Willis will have his practice window opened, but will he start vs. Bears?",
+   "source": "Sun Sentinel",
+   "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQMDRSalo3a2J5bERCMTVUTzZVMEdZM19tYVNYYnFkWjZwN1g2UTlyQ3RXOFRxQXBWMUZaSlNLeGlta3BXSU9BT1dKX0plUGZhMk81dTd2R1FOU3dQX19jU20zck1RWFRHUmcwdWNvUkVOLUdxa2hXandNRXVpd1k4YVlDM0lBM2lqZlZEeEoxd1lxSHNlRW1LQklSVDZaZzRhcHQ3TEhzUDdzQ2RxRHNtQjdob2VpYTNuSUxhMTA1SmlmNHZt?oc=5",
+   "time": "2026-12-08T02:36:30+00:00",
+   "cat": "Sports"
+  },
+  {
+   "title": "Miami vs Indiana: Spread | Prediction Markets",
+   "source": "Coinbase",
+   "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE40aXh3dFBkRV9tN193RUpNaW16Und4WlVzOEFRczlCbW1qM0hFWTVfb05oN3ZxSVp1cEZYMjFzazYwbXR2Z00xUl9fVVJwRTBKaUdHMzVONnQ4ZnV4dmsxdmhGYW5rZldZQWdDSXQxVGpNa25PLWVHV2pGYzM3eEU?oc=5",
+   "time": "2026-12-08T02:35:00+00:00",
+   "cat": "Culture"
+  },
+  {
+   "title": "Miami-Dade Expressway Authority Archives",
+   "source": "Floridian Press",
+   "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5EajZ5dmppckJjYXNHa19NT2dvYk5XdjcwRllOT1BaQ2pleDNjckVma1d6OXQyRHEzSktHclBsQV9jMUdVcmJDcUVNX0pHSjZ5S2NDWVpBZWxRcjQ3TjBtNVhlNnh4Q2tramMwaUpocG8?oc=5",
+   "time": "2026-12-08T02:33:27+00:00",
+   "cat": "Local"
+  },
+  {
+   "title": "South Florida cold front to bring nearly 15-degree temperature drop by Friday",
+   "source": "NBC 6 South Florida",
+   "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQbVZpVkZsc29JcGVCOUdKVlpfTW9Xa0w5NDZYV3JPUEMzYU5fNlJJTWNpbjlCX21tdFk5LTVCMERudmNNT0hJS2JmbXRaQmdZRTlSU0tnR1FsRW8yMElUVWlXdHNMOUtGV0Y3eFg3YmJCVlpYU01GWk1qWENRaG5HYmpIa0JNY3dxZzRrdXdpTGFSckVZNWVXZHAwdUE4SmVYU1JTUkVXT2dqNnE4WDlSWFp2UnVVVDRhMTI00gHDAUFVX3lxTE1jcWhWN1ZPOVBkb1lXbFVJTU9YX0hTN2NtaWR4b3Z1RG9ERmtib1JKcnc0UmJGYXEyLVhSMTNVNmYzTDNmTWpLTGpTeDRabzZQSmpDVXhYWU9kb0JPWTl3MmVfaVNmb1NQOGVkTlVpZ184XzllMmV5dUJwSHdlV2c2bEliV283R1pNQm5jVUlVa0M5a19MZ3lQTjN4eG0wQlhBUXJxQmgtSXIxT2VKUzFxUHg1NlkwZVV0QWQySnZVVGlFUQ?oc=5",
+   "time": "2026-12-08T02:30:56+00:00",
+   "cat": "Weather"
+  },
+  {
+   "title": "Commercial real estate veteran builds charity into firm's structure as he bets on Jacksonville",
+   "source": "The Business Journals",
+   "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQWk85QkM1dHhMdnBiZV92RzBQNk9YV3ZKaHlUVVh1cnFVWUo2T211c0N4QXQwcENSSHFUVkY4bnZlbzlJc2dXX1Z1cGJEQU1DMjVsTnB4ejVCdzVQZkJ0OUF4bVV2SktrdE5RaDZTWl9ZdmhWajZkRnMtMEwxUHU2WXdFcTZFQUhmMXB3SXRSbGRkc2toZW5V?oc=5",
+   "time": "2026-12-08T02:00:00+00:00",
+   "cat": "Business"
+  },
+  {
+   "title": "Packers film room: Run game shows signs of life vs. Saints",
+   "source": "Miami Herald",
+   "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE85TnN5NUFsY09sMjA1dTNpTlpRb25xZnRXZVEtUmVKTzNaQUtIaXpTWDNFYlpHd0FxaDdERDczV2RWelN3QlJfNzVmRnRWcGRVTG1ZWHBrdGNCS3FvUzVRWWRCNllRUjg?oc=5",
+   "time": "2026-12-08T01:49:00+00:00",
+   "cat": "Culture"
+  },
+  {
+   "title": "Watch Harding at Slippery Rock",
+   "source": "Fubo",
+   "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE1FUjMwclBUSGxLdFVTbU42bUg3T25pZ0ZIbHpVckZKT3lmQ3hxNG5JZW5GOVhtMWx0ZHpZTFF2V191dzhGaVEyTS1xTGR4UmgxT1RNd29LcDlfZkFvaUVB?oc=5",
+   "time": "2026-12-08T01:11:04+00:00",
+   "cat": "Sports"
+  },
+  {
+   "title": "Watch Western Michigan at Texas State",
+   "source": "Fubo",
+   "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE5icTN0QWhaY0dEcU1qQzNMZ3VzYjVWRW9WbG84dlp1Wkk1cEdUaUUwQl9XNV9nNFRBRFNhdFN0ZVczSC1XNndtLWFfZEV3RW1nWkM4M29KQnpOQlF0UG5N?oc=5",
+   "time": "2026-12-08T01:11:03+00:00",
+   "cat": "Sports"
+  },
+  {
+   "title": "Brooks Nader, Taraji P. Henson, and More Bring Star Power to Art Basel Miami Beach",
+   "source": "ELLE",
+   "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOdzdnWXV0ZlFpNS1qTk55a0J5bTkwckhrcnQ5NEJfVEtOYkMxQlpsWGdzM2tqQmpFZWwzWjJwb1ZEdi00c01fQjVQN3ZQTEhGc0pIYVRTekxwSUU5NUhNOFdseVlKMlktcGtPOG84SFphNWo4UVh6RzBidU1La1kyZVh4cmxHcVdzT1cyR01vUUFRYkhKaWlR?oc=5",
+   "time": "2026-12-08T01:10:00+00:00",
+   "cat": "Culture"
+  },
+  {
+   "title": "Natalie Portman shows off a deadly masterpiece in Art Basel comedy, ‘The Gallerist’",
+   "source": "WSVN",
+   "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTFBQaVVteE1Zb0Z1NDF1YmpjZ2htMzVLaHpudEVfSU8yTUxYbDMxYzQ1RXAyTDR0cjdFTDhvY3lQOU0zOFQzZmZ1aFFLWXMzOVZDWHVoOWJKYWFxMXB0QkNhb3BqcnJuMzU0OGZmMHdteTZTbDh4OHhDUWFha1c?oc=5",
+   "time": "2026-12-08T01:09:38+00:00",
+   "cat": "Culture"
+  },
+  {
+   "title": "Omar Kelly says Miami's rookies have hit the wall",
+   "source": "Audacy",
+   "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPU1ZpOU1qS3hTN3JCZWVyUzdicHBHNHhHejA3TkxJZ25NVV9xTlZvcFpvV1RMSlRDOGVhOGdSU2UwZDBFcmYxNjdiTUVPcmx4R1M4ZUVHNlpRYTFrVlNaZm5ZQW9sT0JWai1nQ1M0aUNBNGx0SkFITzZfU1BNSlNvYzVmMTRUbkxSTEpfaW5lVFg2LU1HZ1E?oc=5",
+   "time": "2026-12-08T01:04:47+00:00",
+   "cat": "Sports"
+  },
+  {
+   "title": "Miami's Cole McConathy II Plans Transfer Portal Exit",
+   "source": "Wisevoter",
+   "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNX3FpLVQ1bWhjX002YlhkQkE0OWR3M3RJU3BjR01ubUtBQmtxWG8wcjBiODJqRDJmaFNxbnF3YUVxZlFHenVYY3BMNThCYVNfNFYxQWE2TjNMSVdEQjJ6cmRVaUd2SUdRTlRVODZ1cXIybjFJVVcyTjRGUXJYQks0dEhLZUlLUDQzcDg3aDNhdm4?oc=5",
+   "time": "2026-12-08T01:04:00+00:00",
+   "cat": "Sports"
+  },
+  {
+   "title": "Is Lionel Messi Retiring? Inter Miami Star Opens Up About His Future",
+   "source": "Heavy.com",
+   "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQRjVoS1V0UUtZbkxxcUhpb1o0WDVqZTYySzRwcnRxRWtFc1BLZXBOQ293bi1Kdjd2N3pMUzRPWW1lOWk4NzRNc2tzQnRiaXhGeTh4UDJWcWJ1Y1RPV0xNZnQ2WTQyT0NnekZDUzJMSG9zRUJwTTdFYlRqYWVfNnZJZ0E3VEV2Ym5fZkJYSHl4N3BfY1BSWXhnSWxocTR0V1ZNMnc?oc=5",
+   "time": "2026-12-08T00:41:00+00:00",
+   "cat": "Sports"
+  },
+  {
+   "title": "Investor lists commercial building in Iwilei along proposed rail route for $13.5M - Pacific Business News",
+   "source": "The Business Journals",
+   "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOblItcThxWkRSQlhJWGF4NVg4cHNXMTY0ekFjS3hIcXQ4RU1vQXdvWFNldmNhTExkeElRN2tUZTRBRVNWNzIzZ21peDBCc0JZX0R5YkVvSWtGSVNab2ZEVEJ6ZFlHMlNBTFozbmJmamRwdFlXNHJNUzhtUXNxRGJWb01ZZmNpel8wblRZMVM4ekJKdldpdHlJ?oc=5",
+   "time": "2026-12-08T00:26:00+00:00",
+   "cat": "Business"
+  },
+  {
+   "title": "Watch UNC-Pembroke at Ferris State",
+   "source": "Fubo",
+   "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE9oUEU3X2g3V2dyeTBKNnN2Tm9oZzFfZFBHRkRzaXA0U0hhQVFlVGQ3TW1YWDlDLVhrVnU5QzdXMkVFX1hWZVVhU2ZwV0JNcHZCSDVxQUlFM2RTMWZpeUpr?oc=5",
+   "time": "2026-12-08T00:23:23+00:00",
+   "cat": "Sports"
+  },
+  {
+   "title": "Miami-Dade County Begins Road Closures and Security Measures Ahead of G20 Summit in Doral",
+   "source": "재경일보",
+   "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE4wU3dJMmxwRF93Ujd3S21rSC1UNHNOYTBBTU9RbmxnNVZoaklBNktkWjhvYnVIMlVsbGN5cHNaQ2xmalF4S2NYVzdWUmdweEFnVFdpb21PYWlnMjZJRC11T1J3?oc=5",
+   "time": "2026-12-08T00:03:01+00:00",
+   "cat": "Local"
+  },
+  {
+   "title": "Florida audit raises questions over $303,000 in public funding for a popular Miami-Dade festival",
+   "source": "Yahoo",
+   "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNcmJCR1hvQmV0a0I1Q0k4bjNoOXhhZDI2QU83UEt6NzExSVByVHRab1VVTG90cTVxeV9ZenRrSWt1cktxbGdDUUpvS3lOQ1Npc1B1QXRqaXpmQldOVWhvbU01eXlDbndQSzdWMnZmX2htcmZRU0l0WEJQdnhIeG5jQ0o0a2Zzem94UTRhb2l0T1kzSGs?oc=5",
+   "time": "2026-12-08T00:00:00+00:00",
+   "cat": "Local"
+  },
+  {
+   "title": "Doral Prepares Road Closures Ahead of December G20 Summit",
+   "source": "SuaraGarut.ID",
+   "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE44akJQQTl2NDc1dWVQTjZpSXg5SWhhT2hxZGFDN21hbUZiTjUwXzVpVHBoRExtV0RjUTVKQ0xfeU1uUkN0bDdtYUE1aTlpVUgtT0RBRnQtWjRkQXVy?oc=5",
+   "time": "2026-12-07T23:58:00+00:00",
+   "cat": "Local"
+  },
+  {
+   "title": "Dozens of Waymo cars line up on northwest Miami-Dade street, leaving passengers and residents baffled",
+   "source": "CBS News",
+   "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxNdXBzUHRsSnQ1MzFXdmF6RXVHeGxLamtmc2xtckEyMlFtNlhUV1VFUTZ3R3JKZE5TOUkwOXMtNU9xYzJWWVBsQXcyWnhIMy1MaHR2ZF9ya19xRFlQLUZTRFJoVVZYcTJqWmRPU191MUcwWXBLWnpfSHd3cnJkcG5QLWFQLUc1ZWRldklKU1hZWm5fZGV6ZEQ5bjlfdFZCakZTSHlpT25Sc25qZUpsNTI4MnVRNFdmT0VEQThWQ1RTN09Pa0hzd3c?oc=5",
+   "time": "2026-12-07T23:56:00+00:00",
+   "cat": "Local"
+  },
+  {
+   "title": "Waymo said they are investigating after dozens of driverless cars line up on Miami-Dade street",
+   "source": "CBS News",
+   "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxOQ0Jvb1VVbHBEcnlzY0llWmhEa2Z1djMtUHlkQUM4QVE4Smw0cDc4c0Vnd3QydEdvQS1tMnQzMl9OSWUxQWRia0xVcHpzZ2ZYcEV6T3BSbE02SHM5Vm1vWkRkN21BZml3LVRUeERZM0tuWjNadnBGVHYwd24yTElaeE1RMmZxcVlHYU02dGtXRVRDb1o1N1JFeHFVTGY2UjVlNFNZWnFhSWZ1UDVGZldLb1JUdF8yRTBVajhuR2gyLXYxVDR1VkptdmJKWQ?oc=5",
+   "time": "2026-12-07T23:52:00+00:00",
+   "cat": "Local"
+  },
+  {
+   "title": "Silencio at Fifteen: Three Nights That Defined the Other Side of Art Basel Miami Beach",
+   "source": "whitewall.art",
+   "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQWTVqUHBPazBzSmJCMVB4emhDaE9URktTZ1RqcHVfdWNqdVNkQVhkZTBDTW8wTFdMdEZTV3lMQ0lDandyQTZkdDI1Z0xuN29mSHVsSGlQajFSUHFScFZ5UE1nRU9mZmZENWFlZkVtWTNOcTNrRmpUTkxkaG9xWVByMGZ2ZzhrQQ?oc=5",
+   "time": "2026-12-07T23:51:35+00:00",
+   "cat": "Culture"
   },
   {
    "title": "Bodycam video shows arrest of Miami man accused of attacking store clerks during beer theft",
@@ -30,32 +457,11 @@
    "cat": "Culture"
   },
   {
-   "title": "Police investigation underway in North Miami Beach as medical examiner arrives",
-   "source": "NBC 6 South Florida",
-   "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxPMGtQaTdZcHd5VXVxYXFhYXZUWHpDRWNzOHJRZV9lWkh0VFZvX1BOR3FzWWJsOHM1NFI5RVh4WFVKZ3lRcHM4clRBcHFhWk1UTE1pT2k5cmVycFcxbm4zS2lLSmZxbE9Va2RwOGhDWlpGOTgtck1Kbm0wX0YxQU9YT21VV0JQOUdsek50MmZjWF9QM2JNUDhNdFNCQ1lBWXVSQlkxNUxPbkxvdzBNcU1aS1Mtc1N5aEZVWFhUdFNNSFJ0LU5XY0dfUNIB0AFBVV95cUxOV05OOTM0NzNobWUyYm5HWWRCU0tudjk4SjVHX2VQUmMySTBXc19hTXBBdVp6QlExMnRmUkw5dW9SMEFBZ3MweHVqMkRRakVobnI5VFhFYnYzdUJCck5fSjZUUHkwT1dFU3VHN3BFTmdwUXlfNDhvakJzTTdwekRmVEh0cVA5QjFYMGVrOHFBY1ZaWUxjekdYbzV6dmx1dW1xUm1ic1BFaVFzTUtxaXd4Uk9fUm16cnZ3YzhkcmNOMHVaV0ZMdDk4bGJ3cW9uN1d2?oc=5",
-   "time": "2026-12-07T23:24:20+00:00",
-   "cat": "Top"
-  },
-  {
-   "title": "Tesla Cybercabs are rolling into Miami on Thursday. Here’s what to know",
-   "source": "Miami Herald",
-   "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNYnpMLUcxQUdsUG84cmMyUF80Y1FobnBQU2xteXZCQzVYelVhaWxZUHRkWFZiYzRXVU5vSW1UOGtMbWhDTW9COTJFdXdxM1ZIVktfY1ZqcGU2YzZQM1JuV2JJQlpueUVSbU9rb0ZPcUx4TUp2Q3N6X3Z4VXc4VEFaWGtnbXZRRlBR0gGIAUFVX3lxTE9JS0d1bm9TcTdiV180blNlaUdiTnhTVjBMQ19KZ256Z1pXZ092cFNYZ3lockNMNS1Jb2N2MlM3X3NNTmxncGZxZVh6Q0JCRTRNWHJHa1RVZWwxNW51THBDd2dYanZjN3FYNHlBNmhfSFJlQTl1NDRSejFja2xaVnNZMjRFekN1X2Y?oc=5",
-   "time": "2026-12-07T23:22:18+00:00",
-   "cat": "Top"
-  },
-  {
-   "title": "3-month-old baby girl found dead inside hot vehicle in North Miami Beach, police say",
-   "source": "CBS News",
-   "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQRDNhQ3FlbndVVHJNLUZfRmhsZFdrTGZiZnFsck03QXVSa3JHUTA2T0lQNXhUbXozcW5DNmY1Z3IwWGlGWng2XzFKNVdPcHdBcXpPd09iRFgwcjRfb05EaWN5MFpqbXA1a3gwWDFONTB1NnpPcEdEd1lSRVRKb25sOFNjMHE4S3FIaTBlb1BnRmkxNjJwekxXb2hScXRBRE9iN2NpRVdHaTFxVVkzdW1wSUJNcU83LUFLR3ZB?oc=5",
-   "time": "2026-12-07T23:18:56+00:00",
-   "cat": "Top"
-  },
-  {
-   "title": "3-month-old girl found dead inside hot car in North Miami Beach, police say",
-   "source": "NBC 6 South Florida",
-   "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxOWnFzUEZ5TC02Nlc4R0Vnd3d0eDhmU3REcEs1dHM5Y0dySms1bVd0Mm12VnhfbmFPY2JDcjVXbE1GQWRKT1dHVWp4b0hISjVHd2VWWWtVSDFtOF9yTF9OWS1GQWpqYU44cFVQSWtrRVBKbExPMW8td1gyd3pQMzhXZkJNblVuNlBpQzFjZEZSV3h4R1AtUll4WGlZWVZ4RHhSYUptam1sVU1ZckNZQWhTS3hLeWxyT3pfYVHSAcIBQVVfeXFMTUxKYlM1T3BZUWswbGNYSkJxa1c2djNwaWdxV00yVW45QXM0OEc5dmR3aGhmWHFYNGg0eVgyVS1SRldLRndWMFJKdVhPZVBDeWRidkVRZWpuZVhKdkR5Wnd6Mnh5amM0N3g4SG9KWEVWWFNoNW5SNXpDMjctdXltU3puLW9aa1Vuc1VGODI4Qk9jYVd0aENWbHNLemxnR2I5NnB5ZjBscWN4Z09tRHNGdnZpNkx3NEtjRkRKRlZLek8yV0E?oc=5",
-   "time": "2026-12-07T23:15:23+00:00",
-   "cat": "Top"
+   "title": "How homebuilding costs have changed for this Oregon homebuilder",
+   "source": "The Business Journals",
+   "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNTnVLbFlRVUFzWTU4SW45ejhfNlJsTkw2VUxWY3ZjNHFNd3N6YXJNVE9Tb1hkNHhGc2pBS29KUFl4TkJQMHYtaE1RcGt5OEd0bjJEODFrVXVnNnZPWmc1SjljSTgwSmxNVXBEeTVYeWx6TjhWMFlucXNfcEtra0c0UGlGdVNzTGxtejFVQUlB?oc=5",
+   "time": "2026-12-07T23:17:00+00:00",
+   "cat": "Business"
   },
   {
    "title": "Miami Developers Team Up to Build 500-Plus Workforce Apartments by 2028",
@@ -65,32 +471,18 @@
    "cat": "Business"
   },
   {
-   "title": "Police: 3-month-old girl found dead inside hot car in North Miami Beach",
-   "source": "WPLG Local 10",
-   "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOdXNNd1VjM19YT1F5eG9KQTd6ck1Ebkg0b3VFbklwVkxwcWE4eXJXN3VyVzRYTDAxcjB5ZDFRZ2NGaFAtdTJhQ2xrV0tiWUJGMER1LUpfWmg2UHFnQUUxY2gyV28wenNEazItODQyLXhxNW9RcEFkQkc0dDZ5cTV2ak9uXzNhVnQ5Y2g0a0V1cHhLYjJjMjBHd3czNkV2N0QxeEVhWndRTmdHVEx2TnRCZVdkM3FidVRq?oc=5",
-   "time": "2026-12-07T23:09:50+00:00",
-   "cat": "Top"
-  },
-  {
-   "title": "Miami Heat @ Indiana Pacers: Live game updates, stats, play-by-play",
-   "source": "Yahoo Sports",
-   "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE1ZZlJ3NHV5X1NnbEpmWE9WZmh0dEs4NzU4Nk9RUVlyVzJzQzFmalVPbXpXQ0ZUYkR2ckp6X1JXQmw3ZjhCX2xveE81dHVrbE0zcGpDNEJXSGl1VXJNdmtZYS1wUWxGa1U2MGEtYVRjLXBZNlJV?oc=5",
-   "time": "2026-12-07T23:09:43+00:00",
-   "cat": "Top"
-  },
-  {
-   "title": "3-month-old girl found dead inside car in North Miami Beach",
-   "source": "WPLG Local 10",
-   "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOZ1ZEMVNtcW1aWFdqYldYd0xtZC1CVm1DY3J6NTlyaUg0VGNOQVozZldJRVl6ZDZlTTY5XzRkTmZtMDdhYk96aWU4a1RzQmNmZWpzT2VtazA5Mkl2NUtFc2RHM2pHOXFPb1ZZMmdyQ2RkT29PekJwSlpvU2hPTDdOT3RiQUxUNlJxVmU1cEZSaVpTbWZnZzRpQ2N4VGJHYVZsVXFoWElPcUY1YkFWSjJZVTZR?oc=5",
-   "time": "2026-12-07T23:08:45+00:00",
-   "cat": "Top"
-  },
-  {
-   "title": "Art Basel Miami Beach Week Brings Parties and Installations",
-   "source": "Wisevoter",
-   "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPUFdvelU2R1dqdHN1cG5WemR3aHoza1BoU1lJQTVfRzFjXzlabGVXbzJGN2tLOE9lSGxhN01KVERkRlAtbEhMakUyWHQ0WllYMGY0QmJfSGdmVEx5dk5JZGhMVzlUS2FrMmFlN2ZrNWQwLVRVSFQ2b0MzbGRNN1ROMmpPSlR0cTFsanJfNnRidWtsZjYyeUE?oc=5",
-   "time": "2026-12-07T23:08:00+00:00",
+   "title": "Coco Gauff glows in matching satin crop top and ultra-mini skirt for night out",
+   "source": "HELLO!",
+   "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxORGY1Mk93ZGdSNHlXWlo2S1FDMVR6Z3pmR01rLTRQNU5FNzRYVUJBXzYxVjVoblJKWTk3UUtlSkJNaHRMY2wwdWUzWHgxbWVyRmJYbkRxMjQySnhwZ2FxcXlXdElJSExfVjYxNkZUZlNFUWNIMWNfTFByQk1KQVJ4am1GWF9aX1RKcGduZHJUdw?oc=5",
+   "time": "2026-12-07T23:07:06+00:00",
    "cat": "Culture"
+  },
+  {
+   "title": "Hilton Seattle owner trades property in distressed debt deal",
+   "source": "The Business Journals",
+   "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQM3VyTUlnT3JNZUdfVUlGMlFVSWRpUG14MUxadHprTXdEQm0tVVplcGJsSlN6b1ZjMlpMYm9FRzBhOFZOa29wV0hBd3ltVWJJeElRMS0waks5XzRObzRHR3RsV1kzWmg5NWlPT01ycHo3dF9vSVJtY1gzY3N3Z1hBLXl4R1YwMDhMcVluWEdEU0FQcjhNeWpHOUVnUnpuSzVmMjlteEVZNHM?oc=5",
+   "time": "2026-12-07T23:07:00+00:00",
+   "cat": "Business"
   },
   {
    "title": "‘Baywatch’ star Brooks Nader flashes side boob in very risque see-through dress during Miami trip",
@@ -100,32 +492,11 @@
    "cat": "Culture"
   },
   {
-   "title": "Miami Heat announce awful Giannis Antetokounmpo final injury status vs Pacers",
-   "source": "BasketNews.com",
-   "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPVnQ2ZGxNdEFLNnp6cDdaU0Y3VWMzaXRESzhvSzZEZmF2YnVmRkVtdFdhYnMzaHRwcXJLMGRZTEpSYUtCY1B5d05QR21iNzhmNUFIdzlIRHRicV9Hc25JdmNQTDEycUlONm9wc0VYQVlaTlVVRnJNMk0wTmlPb0RKb3JIRkktRWlhaFUyTVlaWW9yQ2FoX1JNQWd2bVBUWVlBbkNjS1VrR2Z1anpsM3NIc0VUZzI4V3Rm?oc=5",
-   "time": "2026-12-07T23:05:00+00:00",
-   "cat": "Top"
-  },
-  {
-   "title": "Toe issue has Heat’s Antetokounmpo missing game in Indiana",
-   "source": "Sun Sentinel",
-   "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNQmNVdVFIUlhxREFjYTVRWmRKLVZxWjU3UXA1cFM4VktHOVAtSmZaaW5IZ1prY0FwajRCR0M3RmFBLS1DRk5CaS03U3U5QnhFaWpRZHFLTUowTjlISkV2SGRGQ0JFc2Jvc1dhZVQ2M2kxWThKaGU2S0VZMWJ6RW1NYmptaU0xT3c5cWhPVTdPVXcyaDdNT1B4MW95b3JqYW8?oc=5",
-   "time": "2026-12-07T23:02:56+00:00",
-   "cat": "Top"
-  },
-  {
    "title": "Rick Ross & Manny Angelo Varas Close Miami Art Week at Leonardo Miami",
    "source": "Haute Living",
    "link": "https://news.google.com/rss/articles/CBMiggJBVV95cUxPcEhHTFB6RVRtdl95d3JGWmhjNFpSR1BPM3JVMnAzTHFuMDR5N2d4NjZhRkpJcmZGTDI1b1ZKY2gyRFFFZDZPbWJjc1NfeExuOFFWQ1l0VFd0STlXdjU4d2pNR3M0Zjlqd3o5QkVoWk1KTGMtaU83RHZ3dmpDMmgwdEFHSEdxbUp3ekFkMzE1dVJ3S3BTVnNiMXNFem5kX1BNQ0w3RlRDWnMzTElRTVNZZk0xTnJvVlJNMFVWVzhJNTFlNEtvcll4bDQwbHRUOTFIYWxDM3RuTmN4amJYZDZPUVY3THNVeTdDSHpSRnZtLXQ3cHIwWUhIa19tclM1WUt2WXc?oc=5",
    "time": "2026-12-07T23:01:03+00:00",
-   "cat": "Top"
-  },
-  {
-   "title": "Key Biscayne lands Taangerine Tiger's first Miami-area boutique at the Ritz-Carlton Key Biscayne",
-   "source": "IslanderNews.com",
-   "link": "https://news.google.com/rss/articles/CBMimwJBVV95cUxQNHhoLUJxekg4Z1dBWU9sOHNNNGU5WE85MFlmVHo1b1l5RndENmRUVnRUN0ZjZG84MHZKNi1Zekh1TUxDOW9tMHNWWl9pMkVoeUpwbHMzMjVNdnBWRm5Jbi0xa3I4VnBDUmxvSzI1dTBPbTREalRPRGl4SC03S3Qtd1BfeURSbWJYd2xpVTVmOXFjN3ZzdWFiaGxPS2NXbFZ4dWdDZkR5UlJRcWxkX203bDFtMjhtdlh2UHNfSHpCZTRSSGt3aGlqSXBrakw2ZVltNnZjbWFhNG5WN2JzNkdRd3prRWZXXzZMNGxCRGhoTkhpd2w1UUJJb1hIejNiMG95dmNuVkgzZ0I0amVaQmVPYjhydjgwSHF2S0tj?oc=5",
-   "time": "2026-12-07T23:00:00+00:00",
-   "cat": "Top"
+   "cat": "Culture"
   },
   {
    "title": "Miami Dolphins 3-round mock draft projection after being eliminated from playoffs",
@@ -135,53 +506,32 @@
    "cat": "Sports"
   },
   {
-   "title": "3-month-old girl deceased after being left in hot car in North Miami Beach",
-   "source": "WSVN",
-   "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTE9iS0FSRzFTSE9ZU002X21USlVIanp5Y0NCRUNVVHlqak9DcWRTQXRWaTkxZ1ZmX1pxcmsyWUQ5OW44RG1qUWwweTFKN3RMQkd5S0N1V1NZV1RVMUp2YW5UcXpoc0dsRWxKeFlGZmc5cWlpei16M3ltdg?oc=5",
-   "time": "2026-12-07T22:58:25+00:00",
-   "cat": "Top"
+   "title": "49ers explore at least 3 Bay Area cities for new practice facility - San Francisco Business Times",
+   "source": "The Business Journals",
+   "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOWkVGNGNIbTdCMU9vOE1QZUdjTHdQemxPUmo3ZVR5RGNmLVZUNU15cGtVSHBFUExPVW5qZWxFZkNCLTNQNHdCMDlMbWJuUnllR3h5T3JKd0hwNTVIZ1pqbVFmcjdUQ3ZkLWp3LTk5QlZzTHdobXdWeHBFLXZ1NTdlTFAxWnpQWFVKSE9sM1ZrbWFuNGRDSm4xVGM5UlFVX19DZmVDVlE4Mzk0b3hOd2JF?oc=5",
+   "time": "2026-12-07T22:56:00+00:00",
+   "cat": "Business"
   },
   {
    "title": "Miami Heat star Giannis Antetokounmpo spends $17.6 million on another apartment building in Chicago",
    "source": "MARCA",
-   "link": "https://news.google.com/rss/articles/CBMi-AFBVV95cUxNVXhwMkNxZ0Q3bGdfeTdtY3VJRHZfWkFBeGdkZnh0a2dOQU90eGNhOU1zLTdNd0JOSnlpbmFCaDZyTy1tY0ZtRVNzZTZCaFhNejNUWGpNWHpyRm03N0lQbGhjaTV4UVRXRWtvOTFZWGN2UzR5RjMyNWk3REJ4ZXpHZnA4WkJXM2lRNmJSQm5IS3U1ZE01RV9Sb0UtMEk5bkpscEJxWUdzeC1WaXFKMWFiallVUUdTa2l6d2pIV1lyT1UwQWoxSjNJRkdkNTZ5aEZOa2s5WHZTRmtFbGZvTXNKQkhndzQ2VG1hZnZlNmZpUjNYdE9sdkpxMtIB-AFBVV95cUxOU2I5T0VMYXJUTEZ4YWZGajhpMkk3RW1KYmVmdHJDT2dBQ1RleUVRUlZyX3M3UTJMdGVoc2x4bnNnWTBfWktUbzFCZm5sR29SQmlBSkdZVUlQeG5HaXZDY21QNDJsWl9RdTVZVF9kMVFjSGRyS3pNRUxxZjR5V3ZuVXFnS2phVWFCSTNQLXJoQ2tBcDBkUWYxQUQxYjlFNkpJVUJGZWdrUFRQd1RiVDNmQ0J5aDhCSlEwNlBNdVM2cWF5dURLUnpCUFNBZFVwcXBESnpaN0tNZG1jalFOQ25HTFR6V1VPOGtsMmx6QU80MzgzMkR4Sk1WUQ?oc=5",
+   "link": "https://news.google.com/rss/articles/CBMi-AFBVV95cUxOU2I5T0VMYXJUTEZ4YWZGajhpMkk3RW1KYmVmdHJDT2dBQ1RleUVRUlZyX3M3UTJMdGVoc2x4bnNnWTBfWktUbzFCZm5sR29SQmlBSkdZVUlQeG5HaXZDY21QNDJsWl9RdTVZVF9kMVFjSGRyS3pNRUxxZjR5V3ZuVXFnS2phVWFCSTNQLXJoQ2tBcDBkUWYxQUQxYjlFNkpJVUJGZWdrUFRQd1RiVDNmQ0J5aDhCSlEwNlBNdVM2cWF5dURLUnpCUFNBZFVwcXBESnpaN0tNZG1jalFOQ25HTFR6V1VPOGtsMmx6QU80MzgzMkR4Sk1WUdIB-AFBVV95cUxOU2I5T0VMYXJUTEZ4YWZGajhpMkk3RW1KYmVmdHJDT2dBQ1RleUVRUlZyX3M3UTJMdGVoc2x4bnNnWTBfWktUbzFCZm5sR29SQmlBSkdZVUlQeG5HaXZDY21QNDJsWl9RdTVZVF9kMVFjSGRyS3pNRUxxZjR5V3ZuVXFnS2phVWFCSTNQLXJoQ2tBcDBkUWYxQUQxYjlFNkpJVUJGZWdrUFRQd1RiVDNmQ0J5aDhCSlEwNlBNdVM2cWF5dURLUnpCUFNBZFVwcXBESnpaN0tNZG1jalFOQ25HTFR6V1VPOGtsMmx6QU80MzgzMkR4Sk1WUQ?oc=5",
    "time": "2026-12-07T22:55:38+00:00",
    "cat": "Business"
   },
   {
-   "title": "Inside the Best and Buzziest Parties of Art Basel Miami Beach",
-   "source": "Vogue",
-   "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1CeVVReUZnX2M4SmI4cHdGcEFuRDZzR3R6NF82cHBMVHQwS1NrYTFCMGxfLXA4WlVOeEdCczd4QkNENWIxM2JVV0NlYmZ4dExqbDkzbFpVeV90bDd5SjhQcEZudzRNSlVmTDZWWQ?oc=5",
-   "time": "2026-12-07T22:51:04+00:00",
-   "cat": "Top"
+   "title": "n8n Women+ in Automation | Miami in-person",
+   "source": "Refresh Miami",
+   "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTFBiQXM0V3JCVmJubGlXZk1HMVJoMG9obWlfdkc2WW5fSE5QMmpJYjJSUFZQV0paU285WXZEVEFSckhCVFRYTDZhNndNWGdrV21rbUVrWnRQZUZ4MXhuLTZEb0M1RGlSQkljdHFWZVFUM1p1MkZDelZXUFJhVQ?oc=5",
+   "time": "2026-12-07T22:54:53+00:00",
+   "cat": "Culture"
   },
   {
-   "title": "Protesters demand migrant boy’s release from foster home in Miami Gardens",
-   "source": "WPLG Local 10",
-   "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQcURRUGpoUmN0UFg0SzlHMnl0dlMxT0VqM1FuOTdhNzAwQ3kzbE5nMkM2b2JfT2tzTUtQTDgxOWtPenM4aWZ0Sl9FYmk4akVMeS1IX1FGZnlJdWpHWmZxWkh2TGp3QTFia3JmOVdnZ0pMbldzSXlWaDRNODUyek9YTk9DczhzNlRHSTVXeDExTy1uZ2c0SzFJLU12SW1EMTFMS3JsT0xPcHpHTms0U2REbXZpcUJwVnRXSktJY2ZwNA?oc=5",
-   "time": "2026-12-07T22:51:01+00:00",
-   "cat": "Top"
-  },
-  {
-   "title": "Miami Former QB Recruit Entering Transfer Portal",
-   "source": "Yahoo Sports",
-   "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPUUtnQUZuSTBUTmM5d2NRcHZDYnVMQk1ZUkgzeW5JSWQ5bFdXa0pqTkVObzBCSV9xREpmS0QwdWduX1REbHZMWVRGT1h4WG55b1llSmVCLVJMbXVqLXNNNDhHUlphRUplbWtvckZKNUpZN0ZyRU5Gcm5UYk1YeDdGUl9WNXY2dGlOWjZLc2Q4c1lmNlRfcWd3dlU4MUdidGs?oc=5",
-   "time": "2026-12-07T22:50:12+00:00",
-   "cat": "Top"
-  },
-  {
-   "title": "Miami Hurricanes news: CFP matchup, ACC title heartbreak and injury updates",
-   "source": "Canes Warning",
-   "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPek9WdmVlak5lNkVuNHVlMW9hajlKbkk4cTFVcm5ob0MxcWxMZ1NnYmN5VE5sRnlxdUlEcmY0bElUaUN1X2dyTFhPbFRfV3dmdjFWOVo5OGFyYVNJOEtUcmlJVnNkV19tdmw5WFRjeUVkQ1cxdDltdnRmUmp3NWNvSTBWNGtndkZvbE1fOTFVMUxaR2RaLUNnZ1JPamQ0bzQ?oc=5",
-   "time": "2026-12-07T22:45:43+00:00",
-   "cat": "Top"
-  },
-  {
-   "title": "How Warren Buffett viewed a changing Miami",
+   "title": "New Jersey firm buys Memphis complex for $22.25M",
    "source": "The Business Journals",
-   "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOOGhnNXZ4QkNfZmlqeTU1dGFTQ194R29CVlhLTm1MVjdRc2dVcHhiX28tb3NCQXhxcWd2MEw1UVdZVUtqLW94VjAxMDJrNnhTQlBpVGt0VVRYWHR4S0pNOEZfMHg0SzItYmpHc2ljM1hKN2JacXcyRjc0Z1BtUkJ0YzVVdUV0RWRMdVFpbDBEZFZQM1lXQWdLUDNITmhNUmpUUm9ldVFYdUZRZjh0dDNEdHhR?oc=5",
-   "time": "2026-12-07T22:44:00+00:00",
-   "cat": "Top"
+   "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQejlpUGdveldYVTNPak9BS1c5WTVLMEdNOWoydm9RNEpwVjNNeXRyZkkwdWlmaWJxMEpWM2l5ek80WHg0MTE3ZkFZQzVwbGRvcnVRbk9oYmVGYW5ITGlzWDFnLVNYM0pjczJfUFFDQ2ljZXU3bVFmSXZDLWo2akp0elJ5Tk1vNXNPOXlkR0N2TzJIaXh1NHhpWA?oc=5",
+   "time": "2026-12-07T22:50:00+00:00",
+   "cat": "Business"
   },
   {
    "title": "Inside Art Basel Miami: The Celeb Sightings, Buzziest After-Parties, and Most Talked-About Art",
@@ -195,21 +545,7 @@
    "source": "WPLG Local 10",
    "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxOVnFkY3hENzFrbUNWcmFqMENWUGhjN0VpeVlXRmFuOFU3NnI2RV9VUV9aUFVuZDJlZG94SVBXRS1mekM3dUtaQVVtNGxZeUR2M0tDV25IV2pmU291S3h6Vk43bXFCWEpsMGZBSjJNTzdvdFlWOEthSjItWE1udjhtUXBnNXhERHJQcTB3RzhWTjE5cWI0VUlkM2hweUZFQTFRc3NPNjJDVXk1UUEwMzN1NWhCaDhNX1NqUXZORm1PZzhZekk?oc=5",
    "time": "2026-12-07T22:43:04+00:00",
-   "cat": "Top"
-  },
-  {
-   "title": "NYLON Nights Party Lights Up Art Basel Miami",
-   "source": "Wisevoter",
-   "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE9ZVXRrc1FyclJvRncxNzhRakZpQmZFOUR3UGw3cDJaOHZWS1M4SUZVRDZ0NzJEdnowX3phTkdDTFk0VEJoMEg4dnZlRm9wa3psYk9wejI3cTJCYXFIZ2xHQ0k5cXpVSDZVaU5CWS1PaDlvN3ZJekdfU3hzWkk?oc=5",
-   "time": "2026-12-07T22:42:27+00:00",
-   "cat": "Culture"
-  },
-  {
-   "title": "The Coolest Cars We Found at Miami Art Week",
-   "source": "Autoweek",
-   "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPTHNVaHRTbGtXRDB3dHEwLXY3TUFuV3BQZXJacGxmZnR1RTRZendBLTQwV0hWOGV3SllsQVRJbEdQYUJEU3pPNHZYTXFSUVczcXdKLWRpaGxuNWpYbDBOdV93amVnUy1oRnFMTmt3VVN2VkpjekJqdlVkeVB4azNUX0RRSVdZSG8?oc=5",
-   "time": "2026-12-07T22:42:00+00:00",
-   "cat": "Top"
+   "cat": "Local"
   },
   {
    "title": "Auto dealership owner expands holdings in Arden-Arcade",
@@ -219,11 +555,11 @@
    "cat": "Business"
   },
   {
-   "title": "Florida AG floats idea for state takeover of Miami International Airport",
-   "source": "WPLG Local 10",
-   "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPd0tEZjJQMHJ1aS04c0doemZMOURSUVAwMFZlWDlQT01OM29BYngxalpJZ0dtUWRucnBVZkVVOWZzUTJzU21oMlNHdVBDMW1NN09tMGs0X1Z6ZUNRTlZkbWZZWVNnck1aenRIand6ZFFwRDNlbFBfcGs5dW5UbmZyd1pocDFEVDRZNi1hRmNGZjRHcFdoaVBHQmlscVFIc3pfU2dSVWZncDZzSTJ3aTNNU0wwc0pqOTBrWHR2RGdwcEFVSnM?oc=5",
-   "time": "2026-12-07T22:37:55+00:00",
-   "cat": "Top"
+   "title": "The Coolest Cars We Found at Miami Art Week",
+   "source": "Autoweek",
+   "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPTHNVaHRTbGtXRDB3dHEwLXY3TUFuV3BQZXJacGxmZnR1RTRZendBLTQwV0hWOGV3SllsQVRJbEdQYUJEU3pPNHZYTXFSUVczcXdKLWRpaGxuNWpYbDBOdV93amVnUy1oRnFMTmt3VVN2VkpjekJqdlVkeVB4azNUX0RRSVdZSG8?oc=5",
+   "time": "2026-12-07T22:42:00+00:00",
+   "cat": "Culture"
   },
   {
    "title": "Miami Haute 50: the entry price rises to $27.9 million",
@@ -233,27 +569,6 @@
    "cat": "Business"
   },
   {
-   "title": "Protesters demand boy's release in Miami-Dade",
-   "source": "WPLG Local 10",
-   "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOSmdIRGJLdTlFNzFCUU1CQzZzLVBSejAyZUpDSllzZ05mQ3ZNa3lTdGxUTjdLRDJIeEhvUTdTQkZQZGJETWNIeDREb1l5cmVab1VNN3NhZDZYSkF6ZUJweGFZUlE4RVlBcWFhSzZYS3hyWTQ2MU8xRngxZnVHOXRNTWQweWx3SnlhYnNIZ1pKX1Fmc1dxZEE?oc=5",
-   "time": "2026-12-07T22:36:37+00:00",
-   "cat": "Top"
-  },
-  {
-   "title": "New management for MIA? Attorney general threatens a state takeover of the airport",
-   "source": "Miami Herald",
-   "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNb0pEUkttZkRIWHNlNy1HNjBrOGYySnJyM0dCSzRrMXMyWTgwczN4dU1WQnJwYjlBcjg5SUxPNUZhN1lTcEJRdFFiWm12SENqb1BLbWVwQ2l6TWRKcVh5aWh4REdWdEhOMGd2YklwQTFoVjFZYmlfaGpQRkVzVXRNM2Q4V3pnX0Vl0gGIAUFVX3lxTE1vSkRSS21mREhYc2U3LUc2MGs4ZjJKcnIzR0JLNGsxczJZODBzM3h1TVZCcnBiOUFyODlJTE81RmE3WVNwQlF0UWJabXZIQ2pvUEttZXBDaXpNZEpxWHlpaHhER1Z0SE4wZ3ZiSXBBMWhWMVliaV9oalBGRXNVdE0zZDhXemdfRWU?oc=5",
-   "time": "2026-12-07T22:29:59+00:00",
-   "cat": "Local"
-  },
-  {
-   "title": "Madonna, 68, launches Club Confessions zine at Delano party in Miami Beach",
-   "source": "Inquisitr",
-   "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTE5mclZ1aEdBajQ3OFh5N01SbEdUNmkzRWNlaVpVTGJVN0lKUW1rM3dKb3EySkx6V3BYV1JxbndaWXMwSkFKdVhYekRrcDExclVVR2pkcE1jTHdpWXItYnJOTzU5b041d0tzSFlyUjFTYXhCRy1pUldTa2h3?oc=5",
-   "time": "2026-12-07T22:28:38+00:00",
-   "cat": "Culture"
-  },
-  {
    "title": "The \"super\" El Niño threatens a winter of storms and tornadoes in Miami and South Florida",
    "source": "CiberCuba",
    "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxOY0JEYU0wckpKWmdkdFF3ZGxzNUpaZzBJOUU5WlVUdy0xZkdsZ0x0Z2J1TzRzQl9OTHlnTzhpalNBMFVBbUZFMXBTWUxLQ1lvR1B2eDlmLUw0eXJtZzkwQkl0bGlUYXhJSjhDTnF3Y1B5ZkpRX0F0Z2NtUzY4OXp3U1FraHI0Wlpic2hVLWY2QWtFQjFTMWxvNlVheFJFUWtGOVZ6Tk1jMlF5VzFXWXNCNDhDcnZoNUFGcGU2TFZuS2FOQUU?oc=5",
@@ -261,25 +576,11 @@
    "cat": "Weather"
   },
   {
-   "title": "Forrest Frank: The Jesus Generation World Tour",
-   "source": "MLB.com",
-   "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQWlByLUk1TGJOUUlYSVVndmdCekRKSUlWRjZXSU50R2tmRnN3TG1jcVA2eUNNLVRfZ3dndXdqOHFaajRCOGJ5MHk2alE5a2w3TTdpS0Q2YU5xTWFKRWpKc0hXdlJkeF9pV290MDE2bmFxME5EOUhBYUxPVnVacV9JUkNZQUpSZw?oc=5",
-   "time": "2026-12-07T22:16:59+00:00",
-   "cat": "Top"
-  },
-  {
-   "title": "Miami's Defensive Answers Are in the Building, However, Will Take Another Level of Focus",
-   "source": "Sports Illustrated",
-   "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPMFRMOEdTdTllMmk2M3VGaUh6djBzS2RoeXVjQkNiYkNBdWxwLThkRmttOTU5QThwczlJRVhaTE55QTMyNE9CNS01WFlQWFkxcGdLWEkyTmtOWmU5MUt1di02OG9BT2R6MEJNaXktZmQ1NWU0R0Z2QW94WGNLRThhTEpKbm93NmxqaGdKb2FiRWZ6V0ZQVFpqMEFjTXRyMHNWanVJeHgwMDU3b0QzTFAwQ3ZB?oc=5",
-   "time": "2026-12-07T22:16:03+00:00",
-   "cat": "Top"
-  },
-  {
-   "title": "Dolphins open practice window for QB Malik Willis, who could return Sunday against Bears",
-   "source": "CBS News",
-   "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOblZJUk50Y1BGNnhpbEM5Z2kyVFd6SXVXRDF2TmkwaFZpTEVrY1ZiMDZ1ZDhCWHB6Z1RaUlhYN2FWUlBfenFOVG9ZQUtZbGw4dkhHVXBrMkVsQ1VCYXpDaXhtbVd3SlBVQTdicTBTZ2hQcnJNNHJKYXJLRGRSLWloRktDdGRYRUhTMjk0U1oxTXZVRjVCV0l2alJIYU9KbmxwbjV4eFl1WmF6WEFjUkRuWC1vVE1CQkxMTnVHX0lR?oc=5",
-   "time": "2026-12-07T22:13:00+00:00",
-   "cat": "Top"
+   "title": "Orion Pro Fund 2026 Opens to Accredited Investors Ahead of Year-End Tax Planning",
+   "source": "Resident™ Magazine",
+   "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPb1Job0hIOUZUODZuTzVPLUJUNXEzZDdxeF9lSUppZXpKLXVaY2l2WGNjQWFsS2R3c2NpLXBzcWRlcFo2b0o3UmpGS2FQN1BDUmQyY29iUmFIMkRNMHpVXy1lU3E3Q0E3czhNUzJodDd6NlA5ZzdPSmZuREVIZGlwZXdHaWZrTXRDaVdkNFV3U0txVzQ?oc=5",
+   "time": "2026-12-07T22:25:02+00:00",
+   "cat": "Business"
   },
   {
    "title": "Nuveen Real Estate scoops up Docusign-anchored 221 Main",
@@ -289,20 +590,6 @@
    "cat": "Business"
   },
   {
-   "title": "Seafood Extravaganza Honors Mike Carricarte at Ocean Reef Club",
-   "source": "Miami’s Community News",
-   "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOeWNYRFpFTERxUU1GcmJXWlpkX3JSMGdhTHJpTm04aGZvMTJKTm95TTFFVzlyZzVncW5HQ0k2SklDMm5pSjhYWDk3V1B2SlFrYVFqMDlPa01nWHNvXzBkMHlwTTZGSnM4OXpOb3c5emQ1YTFsdjVVcFVtVVR1MUs4UXhSalhGekJ4bmV0cE9aVlBRV0tta2otdHZUU05Dd1RKTnlHWWNB?oc=5",
-   "time": "2026-12-07T22:03:05+00:00",
-   "cat": "Top"
-  },
-  {
-   "title": "Texas Tech Faces Miami In CFP First Round At Hard Rock Stadium",
-   "source": "Yahoo Sports",
-   "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQMEhFaHdEeEJZZnROX1d3R295Qi1HWkdvVnc0eDhMa3BIcWV5NV9LRVZaVmN3MTBPM1ZxekRmWUV0d2VwY2YzYjNXR1NZajhoZlNhM3A4SndDN1RvclpXZUZTLWQxak9YanpkUHdUQVpPUWExWW1WbGllSTlnNlFGSk1IejlFUnMwbVV3QzVwSi1BVmpYV0h3?oc=5",
-   "time": "2026-12-07T22:01:00+00:00",
-   "cat": "Top"
-  },
-  {
    "title": "Player evaluation, finding gems for future significant for rest of Dolphins’ season",
    "source": "Sun Sentinel",
    "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNeDlla1MzOG45TEI2ZU9penhlRTFKTEVlREJWODlEcUdmZzUzcjBkRVh6Sk5Oc3p4ZTBmMDNQUzNIZ1VFdDhGdUs5ZENOQUdCLWRoSDFPZ0VzTmZCQnlWV0pROVNVNGFlVFllcnlrNzNKX2h6a1plWFFSSFNGM0RJWUlQV1pHNGxyWmdRcmNIUkg0UWNGSG9Oa3JwbkhhaEd3SW5LaWxKb0xpdXJzenNUekVoOGdHM3FLb1ZCSXN3QQ?oc=5",
@@ -310,18 +597,18 @@
    "cat": "Sports"
   },
   {
-   "title": "Something to Concern Bears Even if Miami Is Headed for No. 1 Overall Pick",
-   "source": "Sports Illustrated",
-   "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQS1hld1FRWWQ1LXMtUmhyQzRRZ3c4bXgxNS1oNTFkODJiSXNuOTg1UEg3NFY2ZFpVdndYX2VOTVRBV25ydG96ZEdyU2hHUnVGekQ5azJ6Z3dQenlXZjBucVFzcE5UbWxHdzI1OXR0ckF2UDN1aEhuV0Z2VWFhRkFtbURObWs4dGVrdFJBYUxTN2dUbjV2dW93VnFZT292LTNnRDNPYzY1VllPdw?oc=5",
-   "time": "2026-12-07T22:00:01+00:00",
-   "cat": "Top"
+   "title": "Body camera footage captures arrest of man who attacked two clerks at NW Miami, Florida-Dade gas station - WSVN 7News | Miami News, Weather, Sports | Fort Lauderdale",
+   "source": "cedarnews.net",
+   "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNbWk5VE02ZVY0Y0FqdHowU0xPaG5zVmdTQUE3Ujl2MVRGY2FvWXVqemZYZUYtdWZicDFZb1dsRWdhcmluaG9nZE1qUk9QakhOeFVGTkxzZUJ4cm5mOHR6M00tQWx2VXhKdVdCdXoySFItZE40dzJmVzE5U3Noa0hTSi10MGhIUDk5QXJveA?oc=5",
+   "time": "2026-12-07T21:56:40+00:00",
+   "cat": "Weather"
   },
   {
-   "title": "Body camera footage captures arrest of man who attacked two clerks at NW Miami-Dade gas station",
-   "source": "WSVN",
-   "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE5VQnZ5NTdnOExvaWw1SUk4SV9Vb3RlaHZhQlBHSWxhZ0t3b1c4VHJvMXJEQU5yeHpwa1BKbkZNRmZXX3VBUHpBX2ozZEZJT1o3dFppNU9QM1JiNWd4YzZEUU9TaWs1Sm8tbThpSEFjVDNuc3FXODd4eGQ4LTBEZw?oc=5",
-   "time": "2026-12-07T21:52:00+00:00",
-   "cat": "Top"
+   "title": "Palm Beach mansion tied to CIA agent’s fraud sold for $27M",
+   "source": "The Business Journals",
+   "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNdTZKRXBiS1FISWU2WlBQa2pfNS10ekNkQmJtbkpiaWhjaE5fVUI4VFFiem5kQkJnWEZkSl9TWm1sS19vdnlVcEI1VGJ1bEctWFBTZ29xMzdqSjNpZnFYemt1T2phTDZlQWkxSFhBTDgwUXdwMVo3THRwLU1uaUI3V0g5WDhtMTh0SWZXUGF2NDNZNDNiQklaVlV1clRPRDZNT3RUcA?oc=5",
+   "time": "2026-12-07T21:53:00+00:00",
+   "cat": "Business"
   },
   {
    "title": "James Uthmeier picked the right fight at Miami International Airport",
@@ -336,13 +623,6 @@
    "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPNWxVd1gxbGlLallsS3hDYU1oWjlWbmdFcllUcFltaEY0c1c5NEUzM0RIZjlYVmRWVUxvRWZLS3F3Q29FelZQT3Z0c3Q5WHBmYXRVMlExaWdWVEJaejNfVk5GSnNqOTZPN3pvOGMtSFNsSlpwelJTdXdXRFhLWkZ3bDJQOWVsbENPNHl2b19ER1hxd0h3Vlp4dFlmM09IRC1KMUxuVHFZY3NmZw?oc=5",
    "time": "2026-12-07T21:41:14+00:00",
    "cat": "Local"
-  },
-  {
-   "title": "Madonna Hosts Star-Studded ‘Club Confessions’ Party at Art Basel in Miami: See the Guest List & Photos!",
-   "source": "Just Jared",
-   "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQX2xka2lwa2V4cGJHNjlpT2VHUExWU0tpM1pmVE55a0t0V2NfeGZNOGRHQl9RaFY2UTNscHJNTUoyeGhwb2RtdjNNTkNMQUVYNHMwQzBtbUdlZ1I2SzlFMjljZi1EWF9tRjAzaXRMRm9LM3hoSnRZN3RqY1FLc2JRbXVuLTRBV0doOUUwQkdLdzV0dzVGWW00QUhxaFdla1NJcmNIX3d3RG10V2c?oc=5",
-   "time": "2026-12-07T21:41:11+00:00",
-   "cat": "Culture"
   },
   {
    "title": "Promises of millions, investments in Haiti and $700K allegedly stolen from South Florida investors",
@@ -362,28 +642,14 @@
    "title": ".ART Award Prize Winners Announced at Miami Art Week",
    "source": "Domain Name Journal",
    "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBjMFNFb2dCZDM5R3ZPTU9nZklSdUl1Z1lKc1hfTEJkR25tVW5ZOVZEYllTVW03Y2RUemlDcDB2OTIzNnpMVUVSbFlZQVFWc2JfUW1ReWQ4QWZrYUpMX0pCZEVjOFR0elB5SjVqMzFB?oc=5",
-   "time": "2026-12-07T21:36:42+00:00",
+   "time": "2026-12-07T21:36:38+00:00",
    "cat": "Culture"
   },
   {
    "title": "G20 street closures is forcing some Doral area schools go virtual. What to know",
    "source": "Miami Herald",
    "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTFB2bFc4c0NHV2w3NlVGMzg4cWpNT0dWZnJMZG00eGE3bDQ0dFlMMS1kbHo3cmZ4cVdZcDlLNFlDLXJhN0VDa254UVpfcFpJT0VjSGk2SnJGODVpME9CZGVQQnRuX2JoVDBmcHAydTBsVDhYOVpwOVFFOVlB0gF6QVVfeXFMTTk1THY0Q1NETkRFaGFNN0k4SWJGYllKYVQ4eE9BTnM1cC0taURkdHM2VlU0MmtMenpjaTNWT0dnSTdLVXlrNTFjeUpfdy1pRnlxZEk2LWFrRGdNWFh3VXVicG1YQlJUUmg0TGxETTNvdDllVTQxZ1JDMkE?oc=5",
-   "time": "2026-12-07T21:36:23+00:00",
-   "cat": "Culture"
-  },
-  {
-   "title": "Florida Democratic senator seeks independent probe of Palm Beach party member arrested on sexual assault charges",
-   "source": "CBS News",
-   "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQeUk1ZVBVbktTZWhEczl2X08xZDhZN3haN1NHUTVPYm1qcXhNa19BRVczTWRVRlNQMnFOWXprTGtFWnh5R2R0M1Vic2ZJNWJUbnF4ZHNUU2s1TzRQTUk0eG9FdnJxcDg4bjJXM013bVdmUnhWcXl3d0dpU3gzSERoMWU0M0NNU0FHdGtrY1p6TVBDdm5yRllGQTBrVWY3eFJCYTBxa0dFYVdoOVVlY1lIUTdiXzZPeGlFU1IxR1B3?oc=5",
-   "time": "2026-12-07T21:35:49+00:00",
-   "cat": "Weather"
-  },
-  {
-   "title": "What Does a Sinking Disco Ball at Miami Art Week Mean?",
-   "source": "The New York Times",
-   "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTFBhbUR6SW43LTFtRVU0SDZRWFBya2RzLW1YZEJocXdsZ2pDMkFtU3ZmZWJCZnNlOWVONWNWT2JVWXJnVmxRSFRnWHZOSFRhTVpCQlhXVzYySkktbzVoY1lLazY4X1plN3dwLTZwTzVHY2JEVXJZVE1pSU1HZmY?oc=5",
-   "time": "2026-12-07T21:34:56+00:00",
+   "time": "2026-12-07T21:36:00+00:00",
    "cat": "Culture"
   },
   {
@@ -408,13 +674,6 @@
    "cat": "Sports"
   },
   {
-   "title": "Chargers fire ex-Dolphins coach Mike McDaniel just 12 games into disastrous debut season",
-   "source": "Sun Sentinel",
-   "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxPYmt1WS1oRDhtUzRyR2ZrZnpCTi1JU2ZYR3oxNG1tS1MtcWEwQkVjLXFKVnJlZkJWcnZQcGpZU3piVGZTdGhKaWlFczJMS1dYMTRjZUlSMmNoQy14eS1SWFltdTQwcGRCZ3VicUkyNXF0c1dOUVg2dUlmaGtQNk5yWXNzejJYOGZ1eDFOWHQyNGU0TFpodUJhMjVRY3VJQUZKWUItUHlhLTQ4QXJJSDQyRElkTms4VG9CeGZOa25lQmhHRWxLUEwzQmJsT0lHQQ?oc=5",
-   "time": "2026-12-07T21:22:04+00:00",
-   "cat": "Sports"
-  },
-  {
    "title": "Textile artist Liz Oliver turns shibori into living sculptures for the Carolina Herrera exhibition at Art Basel Miami",
    "source": "Paris Select Book",
    "link": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxQdm0xWFdWN0Jyb0N0TnpMcDRKaUw1RWxZZ0xjS01nUXJhMENHaDN6S1B1NGV1OWdNUWR4WkVueUFXcDEzZTBUZnBhcVZxYlZ6ME51TEs4czhkdGZiOTk4RmFMTTFUZ1lJRVB0dUR0akp5QllVX19iQ0gyejRWcXBzdFVvYVB5SjJhVzVTQVM4elhHNDFGQV9hM0R5OE1WTjN0akx5b0FXa3FDdU0xVmpJY2VtNm1LcVRBUklONXdCRnpfX0RCMUQ5QmtYd2IwUVlqcU5jTFRaQk0xdV9EY1ktU0xCQmM3eUpWU3YyTXM3MzhJSmRvOWl3?oc=5",
@@ -429,13 +688,6 @@
    "cat": "Weather"
   },
   {
-   "title": "Dolphins’ Malik Willis will have his practice window opened, but will he start vs. Bears?",
-   "source": "Sun Sentinel",
-   "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQMDRSalo3a2J5bERCMTVUTzZVMEdZM19tYVNYYnFkWjZwN1g2UTlyQ3RXOFRxQXBWMUZaSlNLeGlta3BXSU9BT1dKX0plUGZhMk81dTd2R1FOU3dQX19jU20zck1RWFRHUmcwdWNvUkVOLUdxa2hXandNRXVpd1k4YVlDM0lBM2lqZlZEeEoxd1lxSHNlRW1LQklSVDZaZzRhcHQ3TEhzUDdzQ2RxRHNtQjdob2VpYTNuSUxhMTA1SmlmNHZt?oc=5",
-   "time": "2026-12-07T21:06:48+00:00",
-   "cat": "Sports"
-  },
-  {
    "title": "Constellation Real Estate Partners buys UPS site for planned 430K-SF warehouse near Willowbrook Mall",
    "source": "The Business Journals",
    "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQYktJc1J0cHJxcVFjT00zUkhZV0lWQ3NoNlhkN2tpYVdSNFR5akp6NEpyX2pjR0xPYlJXd2JiOFZybk9zNFNyTUE3emR2d0M4UTBMRWVjYnlTUk9xQ2wxVk5Pclg4OUQ5UF9JQXhrY0VXZmVPNEdvZUhtUDJxc0tJZlZaeTJUaHFSVUZFaVNObERVUmpXdjlPVUZUZGVWUXJzV2JVbm1seVNRODg?oc=5",
@@ -443,17 +695,17 @@
    "cat": "Business"
   },
   {
-   "title": "Federal report highlights concerns about Florida’s school voucher program",
-   "source": "Sun Sentinel",
-   "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxORlNBT3JQUTQ3amdWUHROOVM4TXJFTHR3UGZwTmlSdHREQzVma0RJVVlIaDhRN1FYejVHSFlwMkRGUGRKRkR6SW8yOVlUUEFjZk1WeGI1d2s1c1NyYjRfaVV3NEZVNTdUeVN4NEFOTUF2NzNvRVVkRmRkV1BmVzJ5Q2pKWHVmY1gyNmFhNjNBT1dMTUEwQ0pHRHJXMkdsWWluVDhVYXpLSXJmbnJHdlZ3SHNIOA?oc=5",
-   "time": "2026-12-07T21:00:29+00:00",
-   "cat": "Sports"
-  },
-  {
    "title": "Miami’s Billionaire Bunker loses a billionaire: Why his fortune took a dive",
    "source": "Miami Herald",
    "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTFByTGpqcm80b2FqUjQtaFdQU3dqeWU2SW13aU5GcjBOeEhDYVgzOFN4MU1xc2JYWnVhRXZiN1VITDZEUDdVYm9UUWw5SXVmYmd1R3NVazJEQjJPTnRxNnI3b3hXV3VQU0VFeVprOEpqSmnSAXBBVV95cUxObzh4Z3FVdXpEZmRKMVpnVzJ1cWFZVTljd0JTNnNkNGtNZ0xucVpkaU1rNWo3Zmx0V0NtU3ZwTV9oNVQ4cFREWmdzV0V4aTR0TnBTVWNyV3N3dHJwNmUyd1Z3cFZ3WWZ5R2RoU2w2SW5t?oc=5",
    "time": "2026-12-07T21:00:14+00:00",
+   "cat": "Business"
+  },
+  {
+   "title": "United, Sphere launch JV targeting 500-plus apartments in bet on workforce demand",
+   "source": "The Real Deal",
+   "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOaTNMNzdRd2dqVXRTMlY0djRubVNhUXpYWUJybS1NZHlBM2l4OUhnb3d2endmblhzUVptNjZmMm1JU004LTBHajRXMmdxZWVWQmYtSFl2eUh0eHRXc2g5QzBuNmJNNGhOR3o2T1dnMHdnZFBTWC1VUE8zNlZQVHJTYjdfTlIxZVROVDRJZ1l2c1VZU1FwMjNVU0owRzhUc0xY?oc=5",
+   "time": "2026-12-07T21:00:00+00:00",
    "cat": "Business"
   },
   {
@@ -464,11 +716,25 @@
    "cat": "Business"
   },
   {
-   "title": "Dolphins Deep Dive: Perkins, Furones talk Malik Willis’ likely return and answer your questions",
-   "source": "Sun Sentinel",
-   "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNT0NkSGFhaEhWeTJUdDBYd3ZOa0dNT1hmdzZaM3hXb2syVGsxSmJGN1dacmpVb05obTlQQXNhLWlSZmRFZldSWmZYNVJQcnpZN0ZMS01vQUppX0JMWnNXU1Y3MUdkU20yVVI3NjljWkItMldQYndMTzhwcl9qMTVDUUZ1TFhXekp1?oc=5",
-   "time": "2026-12-07T20:54:44+00:00",
-   "cat": "Sports"
+   "title": "22 luxury condos planned in Kenosha's Harbor District",
+   "source": "The Business Journals",
+   "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQNE5ZOW1fOXBRaGlvemJaTEliZUpVNG1ieU1TbE50cF9VaHVqa1Z6ZnM3WmdmNUJyeTVwSjl4SldvREpTcDNaOGE0SzFSUDhrTEwySWp3YTA2WUxxS1N3WmZkQTF2NS1McjU1alBUVE1Ka0tJd01jenFPdXNzdVAwTnhfQVBsbU44OEpjM2V2c0Q5NmVqLUpacWdZZnBlSWM?oc=5",
+   "time": "2026-12-07T21:00:00+00:00",
+   "cat": "Business"
+  },
+  {
+   "title": "Art Basel Miami Beach 2026 Brings 272 Exhibitors to a New Floor Plan",
+   "source": "dscene magazine",
+   "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBxUWZpMFIwM0Q3Y09PRmZQaHozWDhRTUdENlpTZE1BaEJXQmZUMjA2QVc2TWxuV0x2UFNELW9pMVpDb2JsZ2VUc2JqSFd5a2loNkVWMENNRFhvd3VMcUEzS184b3NCRWlDSGZkUGx0ODY3bzFDVHc?oc=5",
+   "time": "2026-12-07T20:55:56+00:00",
+   "cat": "Culture"
+  },
+  {
+   "title": "5 taken to hospital after crash in Miami County",
+   "source": "WHIO TV",
+   "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPOUtWcmJiVGJZbXlvSl9Ta3RnbG9qdFJka0g4bUthUkRpUVJfbmUyZEhCYnJqLTNaVGhZWURvbFNfd3JNbUlPX2JvSi0ycWU4ZFMwclNMMk1iaW9LbE8wRGVxaGVBT0ZPX09CcFRMUGp1M2tobTNyV0RreXJmcE5CNmt0OUllVkIyYmFzVFBrVVNza1Blc1dOYWJjM09JcFF5N3Bj0gG3AUFVX3lxTE84LWlGeVcxSllWaExZMlZrbzJoRV9WRjhpZ0U4V1pKZkhQTU51LWlmMjZjUmZ2Y0cteUVtWTJLb0dzYjZZWTRmeUhFWGVXU01Nc2paZ0E1RDRTdW11OGNUbjQ0d2JFQXh0NUpEOG10S2w5NlZaWnBXV1NkZHB4S0FNMW1ua2tHTExXQkZSdjFXNnpBWk1TSEZ3R1U3cVJFcng2UnVXd3FuVE02RmRWSTcyYkt4NkNJOA?oc=5",
+   "time": "2026-12-07T20:48:55+00:00",
+   "cat": "Culture"
   },
   {
    "title": "Despite warnings, Florida is one hearing away from ending 4 school vaccine mandates",
@@ -482,13 +748,6 @@
    "source": "Instagram",
    "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFBZb0FQeVpUYkFaZk1qOERKSVpDanl1dzNlNnQ0MUkxMTVMY21lUFlIM18yY2RLQjdtcXo5clFvM0d0S0liZl9naTZkcTVpcEJ1WUE?oc=5",
    "time": "2026-12-07T20:46:29+00:00",
-   "cat": "Culture"
-  },
-  {
-   "title": "Art Basel Miami Beach 2026 Brings 272 Exhibitors to a New Floor Plan",
-   "source": "dscene magazine",
-   "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBxUWZpMFIwM0Q3Y09PRmZQaHozWDhRTUdENlpTZE1BaEJXQmZUMjA2QVc2TWxuV0x2UFNELW9pMVpDb2JsZ2VUc2JqSFd5a2loNkVWMENNRFhvd3VMcUEzS184b3NCRWlDSGZkUGx0ODY3bzFDVHc?oc=5",
-   "time": "2026-12-07T20:37:30+00:00",
    "cat": "Culture"
   },
   {
@@ -513,7 +772,14 @@
    "cat": "Business"
   },
   {
-   "title": "Miami Zoo celebrates a birth that hadn't occurred since 1998",
+   "title": "Is Miami still a tech hub?",
+   "source": "The Garden Island",
+   "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTFBKamRYNjZpVWpFYlltY2RLRm00UkptNnZWSTNwTFo5blJMM04zSUpNNEN3Tl80LTBKWnZhdGZBZEM3NG5JWk5BcUVRU09VMUNZM1BzXzlSU1BTT0REaUNpNktDNWY5TFNCMU1GZnlSYzM3d0tZQzhv?oc=5",
+   "time": "2026-12-07T20:30:00+00:00",
+   "cat": "Culture"
+  },
+  {
+   "title": "Miami Zoo celebrates a birth that hasn’t occurred since 1998",
    "source": "CiberCuba",
    "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNYkZqRXFOQzF0Y2NWRkltOG5LT2RIYUNJa1BEd1ZEaU5FN2FNYkVDckpTYzJMQmlOWDZjS1JDN01pVGJDUi1nUHdIZjNwencwTjdBT3R4WTNNb3VIT3VQa2hVTWNfSmhST0xsV3dsYUFnNm14OS13TGNCajB1Q01BNklPeFF4QWJxVXJjblhhYlRPLWZ3SENJLWNIOC1fQ01Lazcyc3oxTmMxQ05BTVZyOFFFN21JOWp0SC1zVUlB?oc=5",
    "time": "2026-12-07T20:27:15+00:00",
@@ -534,13 +800,6 @@
    "cat": "Culture"
   },
   {
-   "title": "Karolina Kurkova BOSS Art of Tailoring Talk in Brickell",
-   "source": "Haute Living",
-   "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOTnR3d3hlOWktZUtxUGRhM1ZfOVBxaklwSV9tZ0Y2VXVsd01MbndCaHpuNTdQN3Z5QlJDb25CN0NZNFRtUzE2akxhdUpLUGRWSFlFdHJLZ0VxeWt1MEVnRkZ1cXM1Nmoyay1LSFJlNzBER1dPaF9ldkh1RUtTT2J5SGRDekphT0Q5N1RKaDhDZTBZTlNFQUVJ?oc=5",
-   "time": "2026-12-07T20:20:58+00:00",
-   "cat": "Culture"
-  },
-  {
    "title": "Miami-Dade Tour Showcases Seven Public Art Installations",
    "source": "Wisevoter",
    "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNS3dUN1dZNjRtdjNweTlsUXJ2bENXUWlqZkZtN1EyT2l2Um5YT1c4WHRYWlRRTDNfaUYtUlRPb2w4Zk5UNlZoZ2RMbG5OQk5uU3ZzVm5taFVwemNYSHp5S3ZtVDJqRjFvNXhxNnFCdlpZcEwxM3RXUXN6VmtTdjNia1FjVEtEaHBOQU01RFg5WlU?oc=5",
@@ -555,39 +814,11 @@
    "cat": "Business"
   },
   {
-   "title": "The holidays are here. How to celebrate in Miami Beach through the new year",
-   "source": "NewsBreak: Local News & Alerts",
-   "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxOejd2Z0V3ZmVNN0RmbXA5MTBteWtGNEhYZGw0ejMzVXloU1BsT0tSSGYwUFJvSE9rbHdVZ0hjN0ltM1h1QTMtM21abk9kaUpzeGlCLWlVelp6bWVBOGhhbm1UNEJ4OU5DTlpla2UxQjlraVZHVW9vNkIxVWZoX3RGTFJ5eHZ6Q3o0ZnY1bFIyUUJEejEzc0J5Y21EdGZuYXdIRXBMRmtVWkpVQTdLY1ZhMldvTTJ4bk5ZUzUyaG1zRVlhemNjX0VHU0hZLUZsajhM?oc=5",
-   "time": "2026-12-07T20:08:12+00:00",
-   "cat": "Culture"
-  },
-  {
-   "title": "Developer secures $130M construction loan for Miami apartment tower",
-   "source": "The Business Journals",
-   "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPOXd1R3VHRmpkM3pNejFlYlJpUjU1R3BXYVpvUy1BU2VFTE5rTWF2QktOZ0lveWxwWHIwdVVKY0wxOEJheWdDU1hvOHV5OWFrNWFjaDRyb1I1SmowS1JFOUljdGNoSlpUMGlGbjZaLW5oRWlCWWNaSEg4Uk84c2tjVVhxV1NDSGxOQkhrUWRsbVotbzNody0td0Y1RlNGQkxy?oc=5",
-   "time": "2026-12-07T20:04:00+00:00",
-   "cat": "Business"
-  },
-  {
-   "title": "I Spent 72 Hours in Miami for Art Basel and Lost My Mind",
-   "source": "InsideHook",
-   "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5sTjBSYUdYQmNVdkdldXVzZm1TVWJ2NHlTVU9aMHJHZzk0UVd4QzhGQnktWU95OHp4ZEE0R3V2cktydE1kYThCX3I3cExQbldRbXh1LW9KOXNhWEw5WEFmMDN2Mm4tdHNuZ1hGQUNLeC10Yk43Qnc?oc=5",
-   "time": "2026-12-07T20:00:16+00:00",
-   "cat": "Culture"
-  },
-  {
    "title": "Seaquarium decision day: County Commission votes Tuesday on 99-year lease",
    "source": "IslanderNews.com",
    "link": "https://news.google.com/rss/articles/CBMi_AFBVV95cUxNaTdkR2ZFR29WSEJQYndSMi1uRlpoUy1PaG9hb3NSRnZTNTFBRDRNbnNoMXpoZTBvUEEzalBaeVJoYzZzd1VIU2oxdjgyUDdmaHhMaXZQWlZtQkpnd1dlQS1FQlIyRzROVy1TSzBLZGFPSXVfSFNGMGN1bVY2blh2WlA0VXdCcXZZcWg4Tk5fSXVCNzVNbHBBR3pwZDQ4TmNzLS1QNndnLWN1NGZtbGUtTjJWdFBZSFBOSExGdlI1YVhYT0dZdEFPbDcxYmsyMjgzUmtaYWdzZUs1UHRmekVIWVA5ZE1qRHYzZFVlUVc2Q2JIYmwwR2xHc0V6SWc?oc=5",
    "time": "2026-12-07T20:00:00+00:00",
    "cat": "Local"
-  },
-  {
-   "title": "Novig promo code NYPOST: Deposit $10, get $50 in trade credits for Heat vs. Pacers",
-   "source": "New York Post",
-   "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQejYxVXpUYUVCcjFoZ1UzT1pWNkZLWl9wYlBCUDRJbnNKWGxDZEJTQjloM2REU2FmRlI0LUF0LXY1UkZ3cHFQcHpSXzk3N1dieHRqM0tqWW1STHFlZzZHc3FUMXNOTTRTQ3dKZjVUVzNobG5uV18tSXRIaGF5VFZSam1TTGtuUWZuMGprUnpuWnVxdkxrTXhtQlg3WE9haGFud0dkWXNhVU1ySlRWNHJMX0pCMUNuS3c?oc=5",
-   "time": "2026-12-07T20:00:00+00:00",
-   "cat": "Culture"
   },
   {
    "title": "Here’s what we know about Terra’s Seaquarium project ahead of key vote",
@@ -604,95 +835,11 @@
    "cat": "Local"
   },
   {
-   "title": "Related Group files two Live Local Act projects in Fort Lauderdale",
-   "source": "The Business Journals",
-   "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNaTZrRjRMSVROVlg1VGItTVlONlNKeFQyTWlwUXR0QzQ5dFlveXVabFA3b1JSQ2NYTHhpWDVXZ01VbF8ydnF3YzVyeWkySzhVbERjSl9sdjB0NEJkSkFkUGNESk83VE1QTG40OXUxM3lXLVRFVnVUcFFLSFBMQUVmT083blc4Q2h4Zk15MFlBclgySTl5NmdReURVdzUwTTJKcmRyMnotRjBMZw?oc=5",
-   "time": "2026-12-07T19:52:00+00:00",
-   "cat": "Business"
-  },
-  {
-   "title": "Heat’s halfcourt offense goes from ‘clunky stage’ to something tangible with Giannis, Bam",
-   "source": "Sun Sentinel",
-   "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNVnhaTlp1NnZST1lTaHFxS0FIXzRWNW9GVm1jN3E0TzFFTERPWGw2bWpsTEEzOVZSSGc4cE5QMzlpUGkyWS1YNWhMVlRGMk5JWE9GYlNtYUVHX3JEcG8wamYyaGE2UVVuRFRodTBzQWY5T1Nqb0xmN0xxMG12MlFXenB1dllJcmlIMUk2UVhua3hzdnZEZEJnNHQ0LWhHRTdMNUFZNDcxTDd5T1pGaHZyczJ3XzBULVRBNVlvMlNYSmZ1eFJy?oc=5",
-   "time": "2026-12-07T19:49:55+00:00",
-   "cat": "Sports"
-  },
-  {
-   "title": "St. Charles winery files Chapter 11 one day before lender's foreclosure sale",
-   "source": "The Business Journals",
-   "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNWEMzM2hYVlZMOGVXdHNUbERxZlZlN2VCUGJtV0h6ZXpqMF9XMGRwQTdaZVFUWmlFTDl1ckFpTjROVGFIajh6VkY5YW5OTkVDZF93SEFzZElZTnhXY2ppR1REenVpc1N2eDlCcm5xcjBZV216VzVXb0tjbFVnX1lOUWt6dkx1YVg2VXN0UDI4b0Zmd25QeFY1WlhBZ01qdWFHeFhj?oc=5",
-   "time": "2026-12-07T19:48:00+00:00",
-   "cat": "Business"
-  },
-  {
-   "title": "Miami Heat's Giannis Antetokounmpo Acquires Third Chicago Apartment Building In 2026",
-   "source": "Bisnow",
-   "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxPc29zbDUxY3BLYkVFSUI3Tk9NVGlHeE54VUFYSGp1d1FOczE1dTFKN0pHNjVSbHFMMTdRS0kydTFvVzdrbjc0TWFrcWcteW84Z1U2Ung3bmllVEJCM2FHcGo1b3BBR1BETzNGRTFHaGk2YkJRUmxGdERqX0hGWlNPWTdDUldiWENUZUtBU2NhdDljZ3E0TlMtd3EtVTRGSDl1R0UwbktqTjZMN1JONHBlMmdfZmltMHNxRzl4b3lqUlBtZDhMdlZuMHZn?oc=5",
-   "time": "2026-12-07T19:44:42+00:00",
-   "cat": "Business"
-  },
-  {
-   "title": "Miu Miu Beauty Brings Miutine Intense to Art Basel Miami",
-   "source": "The Impression",
-   "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNSllTa2N5TVdjR3JIdGZfcHlhcm0xZ1RfVmVkQ0xxX0o1YTBvT3VDb0JZTnoxOHJEUWJENnh0NGNGOURZeFpnZjJTWThLSzZNZ3JRYTNlckhLY3Q0YkczRVk1NHlob3dVa3dfZ3VDb09SdHJpV2VqX3pZWGMwZDBfcFA0MnMwRFE2dlJ3?oc=5",
-   "time": "2026-12-07T19:44:06+00:00",
-   "cat": "Culture"
-  },
-  {
-   "title": "74K New Yorkers fled to Florida in 2024 — and where they settled depended on their ages",
-   "source": "New York Post",
-   "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPRnJDcE9HZ1ZHNDBKcWhGblE3VHZNTkdtZHNCSm90OFduUFlMNjExQ2JkbEVFY0ZhNEd0amRHazhBYnU2d29GMUFfZGdkTGFQcWM3REVoWkRUNTJibzY1QUhTX3VWSkdBRi1JdWtXRFZPTG1qZWVRLU1tUlZTbUJhMkpGMEpxaUFKaWc?oc=5",
-   "time": "2026-12-07T19:42:00+00:00",
-   "cat": "Business"
-  },
-  {
-   "title": "Another One: DJ Khaled’s We The Best Weekend Raises $1.6 Million in Miami",
-   "source": "Haute Living",
-   "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTFBoMU42bnhGYlNTVktGdkRWUS1FSUJpd0tXTXhiNzB6VWlPOS1PYm1BODg1MmI5Rm1jUEFKNlBKZFU5N2xWQmNfUDUtSnRacGMzaEJ0Nlhia3V4UkdPNjRyQlZUQjJlUlBNak9aYlVxc2ZjeVNKZUZBXw?oc=5",
-   "time": "2026-12-07T19:39:45+00:00",
-   "cat": "Culture"
-  },
-  {
-   "title": "FAU gets home-field boost, faces UConn in Boca Raton Bowl",
-   "source": "Sun Sentinel",
-   "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxNZUtsRXVza3M0TkVwZE9CdlNsSHgtVXA2NjJ2YjZWT3lOT3Zxa0lzQzh4THNsWjR0TDFqY0VLSVZ5U3Rhc2g5R3N4YkJrd3JoNWFGQmgtOTZrQXV4Q0YydFpCRVdOQkk3R2MwVkZFb3E5WENxY1plU2F5Ujg5R29yZGN6SEFnZHFrWERaN3BxQ2dsVnJxZzkyYzB5dnJfUQ?oc=5",
-   "time": "2026-12-07T19:38:34+00:00",
-   "cat": "Sports"
-  },
-  {
    "title": "UF Study Links Elevation to Black Population Decline in Miami",
    "source": "Wisevoter",
    "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNaUhoTzJCRTU2N2oyUVJKUnlfMkExRjdDelBfSlFhZUpwREhoSzBBSDBVMlBwT3Y3Sy1qbm9iSTBFYUxRV095QjhqMldzc3d4RWZTazRQNUdsNGVKSzZpOUdrd3FqZWZBeHJudldrajg3TEhjTkhISExNZmNqTUxYZFVETVNaQ1dFUEN2UW1zWUZWQ0w5QUVjSHdjVW1udFBFYUE?oc=5",
    "time": "2026-12-07T19:38:00+00:00",
    "cat": "Local"
-  },
-  {
-   "title": "Miami Climate Gentrification Study: Elevation, Black Neighborhoods",
-   "source": "Hoodline",
-   "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPTjU0Sy1VWU5paUJDUkdVa0dUZUhTOWVCZHVIcUF1Z0xLb1E5LXp6VnVZN1Z2ZnFhTlJTTzVla2N2Sjk2d0l4ajZmb2UyNnNYbUhNN0JIcHR4TFJRcFJ1WUVEekgyU2l5ampycXQ3aVVKd0VqYnUxc3lnamFXUlg2NzZrMDJqcjN1LVpQeUtKRFUzWFdIdzVTOWw2NWxmSFhDSnV4T2FMUWRoRDNpSXItNXRZQQ?oc=5",
-   "time": "2026-12-07T19:30:11+00:00",
-   "cat": "Business"
-  },
-  {
-   "title": "Boston firm pays $95 million for 258-unit North Shore apartments",
-   "source": "The Business Journals",
-   "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOTmhXdEF4R3JmbHd5UjQ3cWlqemExSTZJTjhicE5hVzFSa0llOUxiMzNxVjZianl6c2dIS1BDc0pxQngyQ1hHXzg1THVIR0s2ZFlWekxIZWZyVFJpN29Kb3RYYUVJNnMwRXhhVTNPbk02UzNMVXdaSFJFcF9KT29NSWRTTGpjSEI5cm1BS2JablVtOGc1b2E2eHdSUEF5d3d5RVVRLXVZcno?oc=5",
-   "time": "2026-12-07T19:30:00+00:00",
-   "cat": "Business"
-  },
-  {
-   "title": "Miami Christian vs Belen Jesuit - Boys Freshman Basketball 12/07/2026 | Live & On Demand",
-   "source": "NFHS Network",
-   "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQWXZhVmVOWjVoWlUtcFBrNVpuRXFGNjFXUVNpUjQwcnNmcGZsV0NUaE9WYWdCTTZId214U3cydVZJVXBHejNkclRZSDc1VlV6YWN1ZzhvU1Rxd0tMVEs4S1dhbFRNRkhzSjBzOE0zMU9pYTJ0OWNac1RYY1FkbXJ0T2hvU2tCazQ?oc=5",
-   "time": "2026-12-07T19:28:46+00:00",
-   "cat": "Culture"
-  },
-  {
-   "title": "Theodora Uniken Venema Selected as Top 25 Global Impact Leaders by IAOTP",
-   "source": "The Courier-Journal",
-   "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxNUVNBSXIzTVVuejF5Qmc4bU1wdVpsMnhuOWE1SmNiT3JxT2ZpRTFvT25hcTZJVnR6anR6YlRNMDJHUWNGZlJOMDRRakZudTl0ZHRSMXJCNXBza0J4Q0VNemJEVHF1eUpUOUFDVmtPaWlDbEJVRFhFazF2R2VHalJlR0w5SGl4UHpwam5nSjJXS0NhSm55NnI4eWpqOE5fQk00OEdibVFuSFktV0ZtS0dNZS00RjhZUnpneXhTMTZXTTBFMlBWbDZ0cXRCb0o?oc=5",
-   "time": "2026-12-07T19:27:28+00:00",
-   "cat": "Business"
   },
   {
    "title": "Christi Fraga, Marcell Felipe endorse Jesus Tundidor for HD 112",
@@ -702,20 +849,6 @@
    "cat": "Local"
   },
   {
-   "title": "NBA star Giannis Antetokounmpo’s family office buys a third Uptown apartment building",
-   "source": "Crain's Chicago Business",
-   "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQZmRENUNOWTk0SmdndE5DS3J2dFFVVzJTUlZjTGNSVlZNT2J4Tk5Bd1ZkSHMwRFVEYW1vYmZxc3RlTTNMMEZ4QkZTUDVRR2FvVzBvV0NzVFFRSVZVaG1RQTA1T1lsSWJ1bnJvMlA1WWlJRGJYd0lfVFVfR2l2OFJVMVA5aU1RMDU0ck5qSWxOalpOZDJ1TVAzNGRsLTMwSWM0NGtCS3QwRHFtTGpS?oc=5",
-   "time": "2026-12-07T19:22:05+00:00",
-   "cat": "Business"
-  },
-  {
-   "title": "Omni CRA eyes $6M purchase of auto repair facility for affordable housing",
-   "source": "The Business Journals",
-   "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQeHdMNnhLUFRqcmV0TUFlRllfLS1BRTFka0lMVGw4NFhZR1RMSEs0YnVCSDlXRWxqbklrU1dTek5udUdVZGZ6Wk0zNVEwY0VvUDZIX0o2allBVnZkVW1SdklKU3JyUXA0d21DY3A2aVpYaGVHMktFaFYxQUxVcUNsMW9HWmwtZ29aZUlzRlRkX2FtTlRYWDJKRDZ6eGR3czA3bXdHNmhsdEZwd3hmU1E?oc=5",
-   "time": "2026-12-07T19:21:00+00:00",
-   "cat": "Business"
-  },
-  {
    "title": "17 Nominees Vie for 4 Miami-Dade Judgeships",
    "source": "Law.com",
    "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPMGRtdE9raVd1Ykx3UlNRS2hiTUhtQ1BweWFzU21yOEQ0eGJGUXBrbXhoRUdfcE4zVjFBcHlBYnFMZ2VJUGNnc00zd2x0Yk1KNEZKU3FzWUMteW5rWkZWSGdDcXRBaDBzWF9zcHZSNlJXam9YLVBKbzBLNDh4TEROUVZPZFRodkktVUlpYXVSQ2hEbE9PQWZoLVl6aw?oc=5",
@@ -723,32 +856,11 @@
    "cat": "Local"
   },
   {
-   "title": "Miu Miu, Simkhai, and the Best Parties and Events From Miami Art Week and Art Basel",
-   "source": "Daily Front Row",
-   "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNQS1tTGdseFVkSi01eUlkSFVSWjNaWGtwREd5VzctdlhPZnRhZTAxczdVeXRrVUtuR3BrX2RpMmRIQ0VpajN3Q2xmQmtIZ0w1VHktOXotVXQyUDAtSVo2OTQ1N2dHbTlkWFJ1NzdTMWxObkx3WEFRTVBUSEI4aHV6OUI3ckwwaXBqQkE?oc=5",
-   "time": "2026-12-07T19:20:03+00:00",
-   "cat": "Culture"
-  },
-  {
    "title": "Chop Robinson’s Brutal Admission Says It All About Dolphins’ Embarrassing Blowout",
    "source": "Athlon Sports",
    "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQQ2ZnMWFqd0lxOVlNVUVlOENCZEQ3ZEMzbTVxVGpLRzYyT3JrTlM5dnN2X1pQU2NOTV9uWXRRUVRkUTZ6VURJYUlwWUZuSEhvRy1Tc3c2RXNuVE5wbDYwMGdINk1zUURhQXZNMnJjUS01QVpNU20zalhMWTJ6Y2pYOXBidDlfa0xsLTNHek1EeFU1aV9vSnRmdjNxamtfYjlNZGRGN05EVmZib2RxeUNVRmNKWmROSnctdzRhcU05eFI?oc=5",
    "time": "2026-12-07T19:18:28+00:00",
    "cat": "Sports"
-  },
-  {
-   "title": "Florida investor pays $78.7M for apartments near its planned lower South End redevelopment",
-   "source": "The Business Journals",
-   "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOblVxR25BRmh5akhzUU50V0c5UWRJM0NoQjV0bV9HMUVmaGNmWXhYMllLNEZONVM5bVdlaVhMajhKYk9TODlIYm5JMDJmSnVicEFzaHQ0aGZ5TUpORUpUazdoMlA1YTgxVUVxbnJxaC1LeGpxS2FXOF96dUNsdjhxRWNBdXZyWnRfLXBia2JLNXhMUnNxS1pIcUoxSXR2NnNvQjVWU3RR?oc=5",
-   "time": "2026-12-07T19:10:00+00:00",
-   "cat": "Business"
-  },
-  {
-   "title": "Walker & Dunlop Finances $130M Miami Tower",
-   "source": "Wisevoter",
-   "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPUlRrYjhMTkRUNi1JWHBTRDFJeWR5cnN5RWNoQzNNdXhsUi1MODFPb214MjQwR3RPYk00VWphMWFJQmg0SUFDUEdiTnRHM0w0d0Y2UFNROUl6NGtqSVg1ZWlYTDJMUE9jNm02VTQyNVBxTmtTSXM1STI4Uk1sTzMwRjVhbUpJX2gtLWZhY3JYTDExZw?oc=5",
-   "time": "2026-12-07T19:06:00+00:00",
-   "cat": "Business"
   },
   {
    "title": "Miami’s Mario Cristobal explains costly fake field goal decision against Wake Forest",
@@ -793,27 +905,6 @@
    "cat": "Local"
   },
   {
-   "title": "The Housing Model Every Special Needs Parent Should See | Casa Familia with Miami Autism Dad",
-   "source": "Miami’s Community News",
-   "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxQMTI0YlFjWi1UWUNXQlBfa3BuS3pheFlFNWVSMjh6a0lldFozSXhUY0F1MkhsWGc2M3B6bHZFX0hRaEEwblpZU1N4X0M3czh2YlJMYnhoZ0tzdWdCdEFLSUNXdVFKQVB2RDhQOHR6ekVPcTA2c0FQWHZWNmg3WUZoYkN2eHM0aGJuV2hhNWxlbl9JMkx2aGw4RkN5VTlMLVRTVXVJSkw1TjNtc0hMdGVxSlo5Y0RGRk0xaFJIQ1lET3QzZ0V4N2puaFJVUQ?oc=5",
-   "time": "2026-12-07T18:29:29+00:00",
-   "cat": "Culture"
-  },
-  {
-   "title": "Miami Art Week 2026: The Parties, Events & Experiences to Know",
-   "source": "Modern Luxury",
-   "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE5uT2tnMUI1dUliZVNqSnE1VllXSXZnR1ctaGgxSFV1VE5zT3p0U1IyNEtISWhoZ0Y1REU1N1dXY3BVRWt0OFUtTXk1c21LanpDbldDMEFQa1BSXzdQTHZnd2V6Y3RFdw?oc=5",
-   "time": "2026-12-07T18:29:14+00:00",
-   "cat": "Culture"
-  },
-  {
-   "title": "Watch Youngstown State at South Dakota State",
-   "source": "Fubo",
-   "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE82cW1GMjhnLWFMQUxoUExvTk1DVGk4MXlOV3pFMkh6bDZuS2hMb18xeHMxdTMxYXNFdERTcVJ4Vy1nLUNJbEg3cmM4N18xR19pN0F5cUlrcWh1QW1oTkhB?oc=5",
-   "time": "2026-12-07T18:23:46+00:00",
-   "cat": "Sports"
-  },
-  {
    "title": "Watch South Dakota at Tarleton State",
    "source": "Fubo",
    "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE5hSFhxZkdQSDRRWi0xQng4cGRkSTVBeGhXVmd5R2k4RS1Yb19YNG5TM2JNaHZVN2lVSGFVdjF2OElhbUEyMU4wbWx5WWRhbmo1ZE1KTllfUnRpNkE4ZWJB?oc=5",
@@ -833,34 +924,6 @@
    "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNSjRqU2hFNmV4WHdUbEQxWTh3MktBNEtDUDU1TUl3OVVJbzJMczQxS0FpR0VPNlFPenFIb0pkbWxpM0VYZ1FJUHcxZUxOa203V0c5ekZDVm5aNU8xUnFfNWNhR3JTOEktbWlUbEEyQlYwS3VtUjI5MTBDYUJFMGlQa0VpaFQ5LVdvVExIdV9uUG9ONkZCbUk3dmFwRnlRbEcyN2JrdTd3?oc=5",
    "time": "2026-12-07T18:21:53+00:00",
    "cat": "Sports"
-  },
-  {
-   "title": "Livestream shows boaters find pilot who went down in Everglades after Cuba flyover",
-   "source": "Miami Herald",
-   "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQVDZqTlZSZWlhYm1DMUY2eGpTWnpoLUtUR1JLREJkUENIaFc1alhZOGJRRFBtdHd5Q2NtSng3SkdhYk0xa0owMkZSRkp6WFNyZXhsZEJUR2R2cGtUUDZrMXVOclM4YVdlU0tKZzBQT1FCNDlDcUZlNklVckE1dldXQzZoM3huMXo4NUgw0gGLAUFVX3lxTE1TMlBvZ1pPa2IwdnV3UlQ5ckZWUHl6UGdYZ1B5UFBQZHZMd3JobEtuZGpzN1RxZXVYc3gyaEV3Y1loM1NIQnVFSkZXZ1VMMTMzbnJZOWk5NHp5REJSTmhHajJWaVk3c25MWThzdlhsQlAyZjA2Y0NnSU9ESHM0SUFxNUlkTGxaNERBUlE?oc=5",
-   "time": "2026-12-07T18:17:00+00:00",
-   "cat": "Culture"
-  },
-  {
-   "title": "Gasoline prices rise again in Florida: This is the cost in Miami",
-   "source": "CiberCuba",
-   "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQdlV2VXkwb2FsUUo1RFlKZkRObmgxS2hpdEh4LTBxcUhQUHB4aGZwaFJKY05SV214NGVIRHZFdVMzeUsycFM5UG9BYm1PRjJtVUtwQnBhNmY1aFlqcDJsQVJuMTVFVWhYTjdScUJUVlF5dGkzc3U1UnRoeHFpdDlXTmhraUtNSkNTNUJnWmotUERFcS02aFR1a3M5MVRWbndiWi1VdU0tWmNwUFhaeHhBbk1BU3VRdGpTV3NVVWEzTS1ld0k?oc=5",
-   "time": "2026-12-07T18:00:49+00:00",
-   "cat": "Local"
-  },
-  {
-   "title": "How High Ground Became Hot Real Estate In Miami",
-   "source": "Tampa Free Press",
-   "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTFAtNTJhd1Y4a0lITUdoSEVSd1dueE1xb0JkemhweEU1YlpnbGhua2t3QTJORXRkWVRydzhzV1MyVnB6VnNLTlBwU2doR0V2Y0U0cEM5U204NFhUREcxaXVQWG9mTzNaNFZFY2ptZWR3S2ZLSHBOeXlZUUl0dk4?oc=5",
-   "time": "2026-12-07T17:47:59+00:00",
-   "cat": "Local"
-  },
-  {
-   "title": "South Florida faces near-record heat before cold front sends temperatures into the low 60s",
-   "source": "CBS News",
-   "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOWEhpTHFsbTdXMmVRNzhWbF9iTUZySGVRTkVKSU1vVnNDMExvSk10T2w5Wm5hNmFPWDVuZFBPcGZray1CY1RuWDk5NGJtSEhLS2dPSDBnaFJjX25WZ2pOSkNtMDduREVKaDZfRnpQNmhzS0l4SHRmenQ0WGRDeTJfTDJLdEszMmlEUkNNUXp2UGpNeWFoSXZsV0RiMUxCTTlMY3V3aE5NSWtVV09mZnZTNEVBNXdzV0JJcnpv?oc=5",
-   "time": "2026-12-07T17:44:10+00:00",
-   "cat": "Local"
   },
   {
    "title": "Loans of up to $75,000 and free advice: how to access these resources for small businesses in Miami-Dade?",
@@ -884,25 +947,11 @@
    "cat": "Local"
   },
   {
-   "title": "Mario Cristobal's Reasoning on Disastrous Fake Field Goal vs. Wake Forest + Miami’s Defensive Achilles’ Heel!",
-   "source": "Audacy",
-   "link": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxNVkUxRkN5S190V3JwMWdnZHdsLXNscy1DcUhpLWVMNmV0RlBqWVM0WjZIcTBfd1doRVJXQWZSM18xb09yenNaMm0xRzhBYmVmaEg2NzcydTJGaC10RW04U0o3U1dxM3R1Rm5mRldlaWxTaURxVmN6M2JDS2ZjNHFSV2tmMklISlowUUVOOU04NW9hZjRCdWYxdjNpR3lWODFaS1hHTzVQbmNFTFJpaW83MGxiOW5mN1ZmQ3BzUDJBZkM0RDZLandrMTVTcjVpQ0JLT1c4Z21SZlhtS08zTDZj?oc=5",
-   "time": "2026-12-07T16:54:44+00:00",
-   "cat": "Sports"
-  },
-  {
    "title": "Miami-Dade Braces For Unprecedented Traffic Disruptions As G20 Summit Triggers Major Road Closures Across South Florida",
    "source": "VINnews",
    "link": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxQY3BiWkR3VVBoZHhMQTBCNlY3N2xybmdnclJ5elFXamNtSjRJQXEwR1NIVlBZX2VBQWM5aGliNHJPdmI2QTZIU01hc0RKOGxvVDZkNk1Qc1B5NWxwVUNkcDRrTHZnOG5LTzVJYjlSUmdpSWprT3h3WjJ3Q2pjNkprMkFxT2EzT0RQeGk3WjBrSzUwZEF0YUwyZ0YwVTl3bHZibVJoZTJ2cDVtbXU2NXRGdi1RczlURjBVWkxYSE5SYkFYMjFMTy12c0J5ZG9wUnlkdk1SZDV3TnBBZzlUeWtFRDY4VUZEdw?oc=5",
    "time": "2026-12-07T16:52:06+00:00",
    "cat": "Local"
-  },
-  {
-   "title": "Canes Choke Away ACC Championship 34–31 + Mario Cristobal’s Unforgivable Late Decision!",
-   "source": "Audacy",
-   "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPaVlOdldWNGdWTVphWkROUFBIUkZpTG53N3YtRHRlYVA3Q3RJc2JyZWJHb01VVnl3aHNjekpoV2JlR2U4b1l2YkVIZjk0MnBjcUNHd201TXo4X2ZMbVYtTC1RblJBeUtYTDJnRUtUbHl1bGlQdVpselZPSVBERi05VXU5Z0g1dUUxQlZKb21ySU12MGJ0ZGwteEJOYUxHRWRjZV9saFFSSnA3bGwyX1M1Q0VJaVFJSzg3MTRGcEdSOFBhY05a?oc=5",
-   "time": "2026-12-07T16:51:07+00:00",
-   "cat": "Sports"
   },
   {
    "title": "James Uthmeier targets MIA after Miami-Dade Commission Chair pitches no-bid private jet terminal",
@@ -916,20 +965,6 @@
    "source": "WPLG Local 10",
    "link": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxOcWdjOFBocDZNUnNXTl9jc2hIdHZBMkp2enlRd2JVMHJEa2lLSXByN1BEZ1VHYTNyMzFQSlY4ZGZRNHRoaU9YYXNoSzM5YTFkVDFSLXlJbHNYelM3cU5FQVozcUR6bXdwSUZfNnJHanl1MVV5bFdsc0kyZTZGTW5jbk9qR2lNdHJzaW5TdThubktTSGdrSzhtbkYzaHJobTd5Q2RvSmdjRGlfSHhQT1RJRm5Ea2lSdlV5Wm5oMzdxSWVORUtIcTVXblNsNGo2RnhQcjVmWmdab0VVNGQ2Y2Y1SFYxNlBuZw?oc=5",
    "time": "2026-12-07T16:36:05+00:00",
-   "cat": "Local"
-  },
-  {
-   "title": "Miami Seaquarium redevelopment up for vote. What's the proposal?",
-   "source": "USA Today",
-   "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOb0k0alR0ejNrU1kwZGZyQXctZW1CelNWb2JmMlZidkJuRkI4eUNsRUdwaDNhbFlkUmNxakpHWjlReE9FVloxTFJxano1NHB2R2VMU05mMXJwVzRBZGxuY0pfM2hMOHJWSFdGWlRqWlprelNxNU84blVKX2RPZ2JIcE1INVEzSl9BRUwyQkZSYkVtZ1dLa0Q4QVhFd28yN0ljOWdVUURxQk9RSEY0UXRuOUJGOWJ3NFRwNTNWQQ?oc=5",
-   "time": "2026-12-07T16:19:00+00:00",
-   "cat": "Local"
-  },
-  {
-   "title": "Amendment 3: What Will Miami-Dade County Cut?",
-   "source": "Miami’s Community News",
-   "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOMjVzd2V1b1NSS1kweUVSTHpQb01WcjRTdmhTakpldWhGNldTaG1WbW5SS1o2Z3ROT3N2RFBNd1RHRmZVQXU3Z0lrVzMybDRKWUtySGRYWmp5SHRJekxzUWxUYWFNNG5MYXotRXZNNTdZSkZubzJ4UnVMLW9tSDJ6QkZ3cC16X2N5akRfbkNITmhaRHRDdURQUmpB?oc=5",
-   "time": "2026-12-07T15:58:14+00:00",
    "cat": "Local"
   },
   {
@@ -947,13 +982,6 @@
    "cat": "Sports"
   },
   {
-   "title": "Gallery: Bikers ride in 39th annual Toys in the Sun Run in Hollywood | PHOTOS",
-   "source": "Sun Sentinel",
-   "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOUzJETnd6UHlSRkpwSmIyZ2UtV3Judnp1cDJBNVVfMHZfeE1kNG9qQ1hscDRKZFFpRl9DY281aUlTa05JOUVhTHpzSnpCeVBLNVlhNkhSaV9TWFEzRWkySEJlajNlYlZ3MjlJaGxyTlpKMkhZVWs5c3NYUTBVT0pvMDE4LXZzUlVLQ2RyX01tWVpnVHJaYXF2WmFPQ3p0MS1pWlZ0SmhNX0c5S0k?oc=5",
-   "time": "2026-12-07T15:39:59+00:00",
-   "cat": "Sports"
-  },
-  {
    "title": "Florida faces cold fronts, storms after warm December temperatures",
    "source": "Tallahassee Democrat",
    "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPRVdFTGtCU3J4eXNaMUgtVHY2ZjJhLVIxVG1CVFFTLS1KTFg4VWIxdXl0OG5RdkwwR3pWdkRLLVV2ZVBHUnBnOEZWTnhUN01qQTE2Mkp3TDNiZW0wZG45V3hPQkRLZ3ZOaGRuWUxpai1xMUlkSHdVelBZcHVoM3d1dUJ1cmlGbGpyVGRILU9NMUJ4eHhiM0FBQ1VsQzRFTEdLWnpCQ0RXbUV3bjJhYXc?oc=5",
@@ -965,28 +993,7 @@
    "source": "NewsRadio WFLA",
    "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNOF9RNlp2NEtfeWx5UXFmOVBaR2dkaHcteC02QmVYbjBEQ1dXZ1g1TVM1VUFKdXhKWmRVNTZVRXhRZDV6d21FT0pKUHdyUTJURUpuaGNFVEYwSDVOWG9iWVRIMU95RXB6ZHNGdU5USzdPU1NUNmg3UjJ6ekMxV0x2ZG1id2NLZ0JOOUpvUjBZbU5RenpwTHdScmZyem85MVdRY2YwVW9pakEwa1YwWGUzQ0tZcEwxLWt2Z3BTVHhudHV6QVE?oc=5",
    "time": "2026-12-07T15:30:00+00:00",
-   "cat": "Local"
-  },
-  {
-   "title": "Watch No. 11 Iowa at No. 6 Tennessee",
-   "source": "Fubo",
-   "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE9qZk5uVnJEQ1huM3lYdzFhSHRHZ3dGS1cwbkdsT2xVSmRyLVBUbDZyRm9CVFNqaUtaVDNvZHh3Tm1PUFFkYkZ4ZV91S0NaNkFJTDdXT1FmWkNiX2steGNR?oc=5",
-   "time": "2026-12-07T15:29:11+00:00",
-   "cat": "Sports"
-  },
-  {
-   "title": "Watch Denver Broncos at Las Vegas Raiders",
-   "source": "Fubo",
-   "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE1BYTlfb0xzQ0JMdmtsV2JtdXBzaUpBcEVmVWM3RG54Q0t1ekRlbnlSRXVqTWRoMklBUXlxb1I5djhVeTZ4Z0FadlNaTXFtd1RYRGUwazQ0czJJQi0ybFZz?oc=5",
-   "time": "2026-12-07T15:29:11+00:00",
-   "cat": "Sports"
-  },
-  {
-   "title": "Miami-Dade County Tax Collector Dariel Fernandez Announces Nearly $193,000 in Operational Savings Returned to the Florida Inland Navigation District",
-   "source": "Miami’s Community News",
-   "link": "https://news.google.com/rss/articles/CBMirAJBVV95cUxQT2VibjFaS1VOcFR5QmIyaml1cnF4cDZkcm4xaUxJT3VzTTJKRW1WWmc2Q200Mm1FR3NzZklQVDA3NnFSdHVtaXVfR1FnMjBQMVJlTHZWTDFWbTd5RGhMNVd0a1c5ZC1wd3dvT0hVNllYV3ExNU9RalJkV0w2ZEpXM2tZck96dFZXMGViVncxbWIyMy0xdWREbjZ2WEV1clF5YlZGdTBKSUJSYk5kT3NYOEY0cE1BaHNWeDNHQi1FNUpHelpQSVlOOU80UFN4NXU0SF9iTVRlMHp4UkI5WEVFU3dXeHlZUkhMWWExZEhBM3d3RV9XT2FwQ25KNHBRUklBREpoTl84OVcwcnZJRDR2LUhSUkZFdEY5ZDlDUmZTd0dKYlZJY25LSXFBcUo?oc=5",
-   "time": "2026-12-07T15:25:04+00:00",
-   "cat": "Local"
+   "cat": "Weather"
   },
   {
    "title": "G20 Summit traffic delays expected on I-95, Palmetto Expressway as FHP prepares for closures",
@@ -1007,20 +1014,6 @@
    "source": "Sun Sentinel",
    "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxPQUJ5b2VKWDFqUVRFcHRFYTFGR1lmSHB6THZ2X3lSNW1LZUJjMHJtT0hJcnJWV3pUNGM4N01PX2tCeHlWeXhqSVRmOXBPZHdXb0l5dlJPcGFuMUxxWTd2SE9aSXN0ZVphSjgwaTdyRlQ0ZWtkQTdsc1pwWGlXM3JKYlV3UUVnNWl3Q1ZXckptQTVwSVdUWjdodzFEMU56MmdNaHJlTFdlTjZqU09TeGRYY1k4WF81NHdpMnpZMnoyTWpjU1FPRHVBN0FXTDB0UHc?oc=5",
    "time": "2026-12-07T15:03:37+00:00",
-   "cat": "Sports"
-  },
-  {
-   "title": "Omar Kelly says Miami's rookies have hit the wall",
-   "source": "Audacy",
-   "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPU1ZpOU1qS3hTN3JCZWVyUzdicHBHNHhHejA3TkxJZ25NVV9xTlZvcFpvV1RMSlRDOGVhOGdSU2UwZDBFcmYxNjdiTUVPcmx4R1M4ZUVHNlpRYTFrVlNaZm5ZQW9sT0JWai1nQ1M0aUNBNGx0SkFITzZfU1BNSlNvYzVmMTRUbkxSTEpfaW5lVFg2LU1HZ1E?oc=5",
-   "time": "2026-12-07T14:54:35+00:00",
-   "cat": "Sports"
-  },
-  {
-   "title": "For Heat’s Klay Thompson, sports success a shared experience with brothers Trayce (Marlins) and Mychel (Hawks)",
-   "source": "Sun Sentinel",
-   "link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxPTlhwXzRiOVh0Q0VEZmV2UWh5R0ZEQmFCRzJQTmdEeXVTalpnTjlYckRjZ1JRNm5VbzdWdzh0ZjVwT2xwa212UW03MWlwODc0b2FteHRGUGcyNWtmRG1hWHJWVUM1VWR2MzRfdlByT1B6aXVpVXZfdVM5cEV6dEpyallITkx5UEtRU3dzbjE1dUtKSUU2ZmdUdkdUblhWWnJxQWZHcmlDdWt0azlxYlRRdGlHZ1hsM2lxNnFmX21RcFZFelNrZWhrazJSWGpoZjg3WDlkQjBn?oc=5",
-   "time": "2026-12-07T14:33:30+00:00",
    "cat": "Sports"
   },
   {
@@ -1045,17 +1038,10 @@
    "cat": "Weather"
   },
   {
-   "title": "Dramatic Video Shows Coast Guard Hoist Passenger From Star Princess Cruise Ship 150 Miles Off Miami",
-   "source": "NewsRadio WFLA",
-   "link": "https://news.google.com/rss/articles/CBMi_gFBVV95cUxPbEFobXBpNzNvVkxGcjdodkFmX2VWZGZDbkJ5X3NybHNmT1lqZk9GU1p2ZjNpS2JvUzV4VkF2OVN0am5qSFh2V0pFOUVRNHcxb2g0TjhIUHNiT2prTTJKcGZoeEVMMGE1VkJINGNKcE05dWtUSW16dTgyMi1jeXVSQ0xyRGs4UTNzUW9hQjllRlQ1cXJyeXR1Y1lSWmF3T19KaFVlXy1uWER4aUEta1BBWllLUFJEc1kwVFp3eHRyMHlTZ2lNUXlBYnBWU1MwSnI2M09DYmxHUV80QkRGRWlCSnJzQklSOS1CV3p5bUxURDZZVEVkejNsWE1aVU5tdw?oc=5",
-   "time": "2026-12-07T13:30:00+00:00",
-   "cat": "Weather"
-  },
-  {
-   "title": "Coast Guard rescues boater stranded at sea for 2 days near Florida after Good Samaritan's alert",
+   "title": "South Florida faces near-record heat before cold front sends temperatures into the low 60s",
    "source": "CBS News",
-   "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOU2Vma0hzY1lUX0xvSFFtX0YzU1NYem56RUNaejdZLTl3VDVnSnVicHAxUE12Y1VKd0hLUHpzN3JiX1IzanhXanVBVzZsNVM3Sms2N3dzcjhoVzVMQ3AwaWxuRWc4alRlR2doQURzMUdPVkNZQUJMbGhqNE1faFYwQ2Z0T1BGMndWYWJzVXRBTjQ5QQ?oc=5",
-   "time": "2026-12-07T12:49:00+00:00",
+   "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOWEhpTHFsbTdXMmVRNzhWbF9iTUZySGVRTkVKSU1vVnNDMExvSk10T2w5Wm5hNmFPWDVuZFBPcGZray1CY1RuWDk5NGJtSEhLS2dPSDBnaFJjX25WZ2pOSkNtMDduREVKaDZfRnpQNmhzS0l4SHRmenQ0WGRDeTJfTDJLdEszMmlEUkNNUXp2UGpNeWFoSXZsV0RiMUxCTTlMY3V3aE5NSWtVV09mZnZTNEVBNXdzV0JJcnpv?oc=5",
+   "time": "2026-12-07T12:16:00+00:00",
    "cat": "Weather"
   },
   {
@@ -1078,6 +1064,13 @@
    "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPekRXaHdrNnZBS0JMQ1puRUE0WUI5N3g3eEkzOGtMRWdmS2hyM09TRTRSU0t3eDJOcW9KcV9ZWngyQk1RZWRDc052ay1fSEw1di1XQlJwOGxlOHh6cTNYRjM1TW9tTFA4OEZJa3gycnNtRDZUNWZKVERkOVRYOFNYc0xQak9QdWlMX2JDVTluSXRVVkF6NVd2ekszR2FITlU?oc=5",
    "time": "2026-12-07T11:59:59+00:00",
    "cat": "Weather"
+  },
+  {
+   "title": "Watch Live | WPLG Local 10 | Miami news, weather, traffic, streaming | Local10.com",
+   "source": "WPLG Local 10",
+   "link": "https://news.google.com/rss/articles/CBMiQ0FVX3lxTFBXX3N6VS1kcUgtTV8tcWxCanBBSHM4YXNCR2pIMnlHMFFzNmNZdS00NmlWc09FV0xjSEI5aGVOYlJFNkU?oc=5",
+   "time": "2026-12-07T11:57:11+00:00",
+   "cat": "Sports"
   },
   {
    "title": "VIDEO: Massive 16-Foot Python Captured in Miami Residential Yard After Neighbor Spots Reptile",
@@ -1115,11 +1108,32 @@
    "cat": "Weather"
   },
   {
+   "title": "ASK IRA: Is Davion Mitchell’s Heat pricepoint about to become double or even triple?",
+   "source": "Sun Sentinel",
+   "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPQjNQSVpzcHdNOWtfQnB2czVmNWdqTzI3RDluLW1VRm5NNjdmSkFaLVdQNDAxNnM5UGtYTkhRMS1IcXNsa3E5RC00N3d1OUhyM2x1U0JQWDNiUW5hSzlzakVqLVZNeXdDZzVVOHBKOC1GU09RRGNMbXdfNWlFOW5ROTBVQUZ4OWNZdms5R0JJY2dRZFdHQU04eXlkU3BacWJhcFRQTGZNQkxjTmNJZ1YzRjh4cU9HSmFaNGxYN2N2UQ?oc=5",
+   "time": "2026-12-07T11:07:19+00:00",
+   "cat": "Sports"
+  },
+  {
+   "title": "Morning Update: South Florida’s top stories for Monday, Dec. 7, 2026",
+   "source": "Sun Sentinel",
+   "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQRGVSbTNBR3ZpY3lLYlA4SjcyM2s5al9iYTQzMU9mNFBMdURCa0p2VDBsbUc3MW1Gc2lsa2VYWEtrM2NlZF84UXF2OGFpQU9kNGhnTkZMRXc1d05La05oSkJ1VXk5WGRkZGZWQUdOMmJkNmN1OEhkYVJkY0N0TEN2azhISnF3czl4UmVKREVCRlVRMkNhS0xVb1hXbEpUM0F6d1R6VnYtRQ?oc=5",
+   "time": "2026-12-07T11:02:31+00:00",
+   "cat": "Sports"
+  },
+  {
    "title": "#7 Miami Hurricanes Return to College Football Playoff",
    "source": "NewsRadio WFLA",
    "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQaU1PVEwxNUVXYTlUZW96cUp4eTJwbG9menNvSGR2a05VeklzbzBsdmlKZ1VQU2loVnNfTXZiUVJVSjZGMVRHUlVmbnI4SWVZdi0yeGRFSzdsNVRvTmlpaUE5VFAtbkZHcTI1OHlSUEN6Z3doWHpEcGV1TGlGamhkOUpnVTVib3VHX3VJTjlFeXpKVTQ5U1hXb2Y4VHc0bjlhamJUc1NFbjZJSU5OT2Y0ZjJNcDNoSzQ5RUxob2Q2TVg?oc=5",
    "time": "2026-12-07T10:48:00+00:00",
    "cat": "Weather"
+  },
+  {
+   "title": "Rueben Chinyelu posts third straight double-double as No. 3 Gators rout Vermont",
+   "source": "Sun Sentinel",
+   "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNZi00NzNXOTdFbFpJdDN2R1NsR253ZUoxV0tDZ1VxV0k5YWJ4RGVOMVY5SUdKT29mY1Rid1poV1hacFozWDJSLXYyOVlzY3BHdjhHb3g0RnAwMW1JcjBFMGdjaDNMRkctS0lQeWkwN2NCeUxpRnEya2JWV3NIcjJwcjFyVm4wcEdCOXNoalppUG9UdV8xUjZXRE5NaXp4VVNXQjdZX1RXOW1ZZw?oc=5",
+   "time": "2026-12-07T06:19:18+00:00",
+   "cat": "Sports"
   },
   {
    "title": "Warm, Mostly Dry Days Ahead for South Florida Before a Late-Week Cold Front Drops Temperatures",
@@ -1129,17 +1143,17 @@
    "cat": "Weather"
   },
   {
+   "title": "Watch Ferris State vs UNC-Pembroke",
+   "source": "Fubo",
+   "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE0zMXpnV0Rtd21CNzNnQzBsTExGTWlZc2M4MlpOMHM0RlhCNHA3dGJFblVCOHo1NjlCX3BSOG1IQVZXUGVmTUY2WTJSMXMxMDIxeHRfXzMzcWR1MG8yY1pXdF8zRUt2Vm9BQk5SR0VSUVNTSmU2YWQ2WktpdFY?oc=5",
+   "time": "2026-12-07T05:46:51+00:00",
+   "cat": "Sports"
+  },
+  {
    "title": "Pilot who dropped leaflets over Cuba says he's alive as authorities search after Everglades landing",
    "source": "CBS News",
    "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOQ0M3SUZIOXR4VnVKb1FuMWxJQ0dkRzZXb3l3NGdCUDFGUDhSbnlkemtGSFI0V0ctQXZ1VHprZlYyQ2tFV2dTbDFfLXFUWTBsNGtIcUhiT2RaRXp0OWZQNVhnbC1aTGZDREFOTlVseUxZUDlKOWtmejNfcmVicTd2WTV3X00yS3VtTUhDZkE1bUk5VHhLZ1ROTGtXQ09tbEJBcmpNVA?oc=5",
    "time": "2026-12-07T01:49:00+00:00",
-   "cat": "Weather"
-  },
-  {
-   "title": "Sabrina Ullman",
-   "source": "WKYT",
-   "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE5tR1ZBWF9ucEZaWnl0MEdidk1ZMzNhUTF4cUpUZHc1WmY2REJEQnF4YmtEaTFqaEVzVy1iV1JiSVA5RUhqMHJYbnhKUGdwOFhFb29jQlNrSQ?oc=5",
-   "time": "2026-12-07T01:23:13+00:00",
    "cat": "Weather"
   },
   {
@@ -1150,31 +1164,17 @@
    "cat": "Weather"
   },
   {
-   "title": "Human composting services come to Florida",
+   "title": "Thousands gather to honor Bondi Beach victims",
    "source": "CBS News",
-   "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPVkt6bzhjdjUxaE1mcmxLRHF1Ml9YdF9sbll5Q2lGZldCaHQwcngwYnNaUG9UMnI4ekJFRjBlZmRGR0xoVDd0cHh3eWpTZ3hvMDVMVjBmNi0zSmY1WFE4NHFGdFVUVGVQRmE3THJTX192RGZ6WmVzZnBDVHBzMm54cENoUWg?oc=5",
-   "time": "2026-12-07T00:12:00+00:00",
+   "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNNEFYVGh2X09obTQ0c3F6RFdSSk00RjkwZVVjSGlNNVFHY2pqMlFqTG1kODc1aGJfbTF1SjhrMDFnNU9mXzF3b0hhRU9TQXp3amszZUZTdzgxblo5Q2NDWHFCcTdTM2drdHdLT01Tazh5aVl3SWdiSW5DSDVhVWVmRE80UW83NVpTUnc?oc=5",
+   "time": "2026-12-07T00:23:00+00:00",
    "cat": "Weather"
   },
   {
-   "title": "Warm Start To the Week",
-   "source": "WSVN",
-   "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE15cUg0aEFLRTBPSGZXVUNzT3VKUlVkUTROanNmLVVfOTZYOTMxSncyVTh0WVRMLXhhd2M5S0tGak14dDBlR2xqaEE1SU0xa21jbTZuMHNtdUNyYXBXVWNkYmhoaw?oc=5",
-   "time": "2026-12-06T23:41:40+00:00",
-   "cat": "Weather"
-  },
-  {
-   "title": "Pilot who flew over Cuba with leaflets flies again",
+   "title": "Blanche: \"No evidence\" Jensen Huang has been offered pardon",
    "source": "CBS News",
-   "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPcFZHVE5QSlltREpSeWt0WU5TelZadGdOQktFU0hsbEdqZE9rOWwxRXpzVE5HS29TWkllcTh1NVFxUUo0c0lEY0VocFQ5OUM5dTlicGNLMURYMXViN1J4bkI4TktuVWY0aUY5eXBYdS16WEx3ankwZ09fN1NsWG5xb256dU5uMk1WR3VobWVDTDA?oc=5",
-   "time": "2026-12-06T23:38:00+00:00",
-   "cat": "Weather"
-  },
-  {
-   "title": "Local 10 News 24/7",
-   "source": "WPLG Local 10",
-   "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE5iWUZWWkF0MUNWelBsWlgtVmo4V1VVR19PMlFtX1lQcDBfdHdaR1p3SlpVSlhvcEZnMTVySmstamtUX0tiWUhPZG9wUkxhSDA?oc=5",
-   "time": "2026-12-06T21:18:10+00:00",
+   "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOYldzcjV0SHdzdEp3emdfMnVlS3JhMHFyQzVKSEVSaUFXTktLTHRfNXpuTzY4UGp4S3FaMjQxRHZmTVZ6X2pXTWpFZWFkdmxuSlRyOVhyLW1rdkVkeFhoVW9YbVpUOVJFVkN2LXRNbllTYWFPVmQ1VXM0WmUxLXBHQnRGVk9MUzNBbGd2UWp1b3djWTVoTnFmaw?oc=5",
+   "time": "2026-12-07T00:21:00+00:00",
    "cat": "Weather"
   }
  ]
